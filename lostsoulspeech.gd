@@ -1,14 +1,18 @@
 extends PanelContainer
 
+
 @onready var label: Label = $MarginContainer/Label
 # Set this to "reaper" on Reaper's bubble, and "lostsoul" on Lost Soul's bubble in the Inspector
-@export var owner_name: String = "reaper" 
+@export var owner_name: String = "ruinsoul" 
 
 var dialogue_lines: Array[Dictionary] = [
-	{"speaker": "reaper", "text": "hello there."},
-	{"speaker": "lostsoul", "text": "welcome to the game."},
-	{"speaker": "reaper", "text": "press the button again to close me."}
-]
+	{"speaker": "reaper", "text": "Hey, are you ok?"},
+	{"speaker": "ruinsoul", "text": "I just miss them so much, why me why did I have to die in that fire that night, I feel so alone...."},
+	{"speaker": "reaper", "text": "Hey I know it's hard, but you have to push through, I’m here now and you'll be reunited with them eventually, now let’s get you unbind from that painting and let’s get out of here, ok?"},
+	{"speaker": "ruinsoul", "text": "NO NO I can’t leave I just can’t...... let me stay please"},
+	{"speaker": "reaper", "text": "holding onto the past will only hurt you more and make it worse focus on the now and here let’s get you some where better than this bitter moment hm?"},
+	{"speaker": "ruinsoul", "text": "I....I... I guess your right"},
+	]
 
 var current_line_index: int = -1 # Start at -1 so the first press goes to 0
 

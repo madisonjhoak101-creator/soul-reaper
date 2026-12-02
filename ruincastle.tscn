@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dwpfqqpjnvu7a" path="res://level2.gd" id="1_dayng"]
 [ext_resource type="Texture2D" uid="uid://vg78na4rfmto" path="res://ruin castle.png" id="1_klipk"]
 [ext_resource type="PackedScene" uid="uid://chmm0wxh2qmlw" path="res://reaper.tscn" id="2_klipk"]
+[ext_resource type="PackedScene" uid="uid://blnimb2ub230y" path="res://castlesoulspeech.tscn" id="4_chiao"]
 [ext_resource type="Script" uid="uid://eonilqr07oy5" path="res://town.gd" id="4_kjgoc"]
 [ext_resource type="Script" uid="uid://bk8pvfsb3q547" path="res://ruincastle.gd" id="4_rum34"]
 [ext_resource type="PackedScene" uid="uid://b5wjd23ojshqx" path="res://ruinsoul.tscn" id="5_kjgoc"]
@@ -94,8 +95,8 @@ texture = ExtResource("1_klipk")
 position = Vector2(0, 358)
 shape = SubResource("RectangleShape2D_g4v7s")
 
-[node name="Node2D2" parent="." unique_id=1538676072 instance=ExtResource("2_klipk")]
-position = Vector2(-618, 223)
+[node name="Node2D2" parent="." unique_id=1538676072 groups=["player"] instance=ExtResource("2_klipk")]
+position = Vector2(-581, 214.00002)
 scale = Vector2(0.15, 0.15)
 
 [node name="Rain_heavy" type="GPUParticles2D" parent="." unique_id=1057215245]
@@ -122,6 +123,13 @@ shape = SubResource("RectangleShape2D_57qmd")
 
 [node name="Node2D" parent="." unique_id=466051746 instance=ExtResource("5_kjgoc")]
 position = Vector2(269, 245)
+
+[node name="Control2" parent="Node2D" unique_id=137077475 instance=ExtResource("4_chiao")]
+top_level = true
+offset_left = 196.0
+offset_top = 134.0
+offset_right = -820.0
+offset_bottom = -482.0
 
 [node name="spawner" type="Node2D" parent="." unique_id=914775801]
 position = Vector2(521, 202)

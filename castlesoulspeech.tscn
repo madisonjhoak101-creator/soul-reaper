@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://blnimb2ub230y"]
+
+[ext_resource type="Script" uid="uid://bdffmrs1g2765" path="res://lostsoulspeech.gd" id="1_72jr6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_chiao"]
+
+[node name="Control" type="PanelContainer" unique_id=45909364]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 119.0
+offset_bottom = -373.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_chiao")
+script = ExtResource("1_72jr6")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=851558058]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer" unique_id=1840068778]
+layout_mode = 2

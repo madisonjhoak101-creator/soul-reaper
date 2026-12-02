@@ -20,4 +20,5 @@ theme_override_constants/margin_bottom = 10
 
 [node name="Label" type="Label" parent="MarginContainer" unique_id=1709869096]
 layout_mode = 2
+theme_override_font_sizes/font_size = 13
 text = "Hi i don't know where i am can you help me."
