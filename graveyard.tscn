@@ -9,6 +9,8 @@
 [ext_resource type="PackedScene" uid="uid://dldppbin41vlo" path="res://graveyardsoul.tscn" id="7_37oy6"]
 [ext_resource type="Texture2D" uid="uid://d4k3eomyfh7ta" path="res://pixil-frame-0.png" id="8_c0g2f"]
 [ext_resource type="Script" uid="uid://bgxfsbgqf72t0" path="res://bolt.gd" id="9_15rbh"]
+[ext_resource type="Texture2D" uid="uid://ctrugkeg6gl4j" path="res://1189.png" id="10_15rbh"]
+[ext_resource type="Texture2D" uid="uid://5bcg1e8vs155" path="res://1187.png" id="11_5vn3g"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6ok5c"]
 size = Vector2(1395, 64.875)
@@ -90,6 +92,12 @@ size = Vector2(20, 182)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
 size = Vector2(70, 213)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_57qmd"]
+size = Vector2(92.5, 52.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d0u6y"]
+size = Vector2(833.9356, 820.88666)
 
 [node name="Graveyard" type="StaticBody2D" unique_id=2060923638 node_paths=PackedStringArray("player", "spawn_positions")]
 script = ExtResource("1_gsvtp")
@@ -187,6 +195,30 @@ script = ExtResource("9_15rbh")
 
 [node name="Timer" type="Timer" parent="Sprite2D3" unique_id=1484300487]
 autostart = true
+
+[node name="Area2D3" type="Area2D" parent="." unique_id=1460388163]
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="Area2D3" unique_id=478550499]
+position = Vector2(-220.25, 162.75)
+shape = SubResource("RectangleShape2D_57qmd")
+
+[node name="Sprite2D4" type="Sprite2D" parent="Area2D3" unique_id=110819572]
+position = Vector2(-222, 161)
+scale = Vector2(0.108898655, 0.10983262)
+texture = ExtResource("10_15rbh")
+
+[node name="Area2D4" type="Area2D" parent="." unique_id=1077959401]
+position = Vector2(133.125, 55.750004)
+scale = Vector2(0.08235005, 0.0828853)
+
+[node name="Sprite2D5" type="Sprite2D" parent="Area2D4" unique_id=493467304]
+scale = Vector2(0.9999999, 0.99999994)
+texture = ExtResource("11_5vn3g")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D4" unique_id=375246512]
+position = Vector2(-5.6140137, 26.908142)
+scale = Vector2(0.99999946, 0.99999946)
+shape = SubResource("RectangleShape2D_d0u6y")
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]

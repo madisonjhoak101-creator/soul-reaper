@@ -34,6 +34,9 @@ size = Vector2(119, 235)
 [sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
 radius = 33.01515
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(990.37616, 297.43533)
+
 [node name="Node2D" type="StaticBody2D" unique_id=1134470995 node_paths=PackedStringArray("player", "spawn_positions")]
 script = ExtResource("1_8im6m")
 player = NodePath("Node2D2")
@@ -102,10 +105,18 @@ texture = ExtResource("8_d8dn4")
 position = Vector2(-478, -469)
 shape = SubResource("CircleShape2D_g4v7s")
 
-[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1024454529]
+[node name="Area2D4" type="Area2D" parent="." unique_id=1413436643]
 position = Vector2(-354.99997, 92)
 scale = Vector2(0.09390364, 0.114555255)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Area2D4" unique_id=1024454529]
+scale = Vector2(1.0000001, 1)
 texture = ExtResource("10_bw3fi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D4" unique_id=466994422]
+position = Vector2(-10.649513, 8.729439)
+scale = Vector2(1.0000011, 1)
+shape = SubResource("RectangleShape2D_g4v7s")
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]

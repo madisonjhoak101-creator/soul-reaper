@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://ywtn7mey2v1b" path="res://area_2d.gd" id="4_gwqsq"]
 [ext_resource type="PackedScene" uid="uid://d0cwfoiilawgw" path="res://townsoul.tscn" id="5_nki3b"]
 [ext_resource type="Texture2D" uid="uid://bxhqrwkq1fxbv" path="res://lost souls_20261120102417.png" id="6_tkreh"]
+[ext_resource type="Texture2D" uid="uid://kqqocgw8ig01" path="res://1186.png" id="7_525j1"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
 size = Vector2(41.25, 240)
@@ -15,6 +16,14 @@ size = Vector2(1404, 77.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_d0u6y"]
 size = Vector2(23, 317)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g4v7s"]
+radius = 320.03766
+height = 1275.5264
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yf5fn"]
+radius = 427.312
+height = 878.5
 
 [node name="Node2D" type="Node2D" unique_id=853713800 node_paths=PackedStringArray("player", "spawn_positions")]
 script = ExtResource("1_nki3b")
@@ -61,10 +70,28 @@ shape = SubResource("RectangleShape2D_d0u6y")
 [node name="Node2D" parent="." unique_id=1641699941 instance=ExtResource("5_nki3b")]
 position = Vector2(-65, 244)
 
-[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1654894263]
+[node name="Area2D2" type="Area2D" parent="." unique_id=106905110]
 position = Vector2(75, 212)
 scale = Vector2(0.10311284, 0.09094284)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Area2D2" unique_id=1654894263]
+scale = Vector2(0.99999994, 0.99999994)
 texture = ExtResource("6_tkreh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2" unique_id=894293233]
+shape = SubResource("CapsuleShape2D_g4v7s")
+
+[node name="Area2D3" type="Area2D" parent="." unique_id=1196403000]
+position = Vector2(274.99994, 204.99994)
+scale = Vector2(0.05850541, 0.07968128)
+
+[node name="Sprite2D3" type="Sprite2D" parent="Area2D3" unique_id=475740679]
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("7_525j1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D3" unique_id=1517533230]
+position = Vector2(17.09348, 50.200764)
+shape = SubResource("CapsuleShape2D_yf5fn")
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]

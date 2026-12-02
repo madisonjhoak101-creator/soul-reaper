@@ -24,6 +24,7 @@
 [ext_resource type="PackedScene" uid="uid://mqmaywk7bsln" path="res://swampsoul.tscn" id="21_y02kx"]
 [ext_resource type="Script" uid="uid://bdn6u2d4xg2u2" path="res://fish.gd" id="23_la5lh"]
 [ext_resource type="Texture2D" uid="uid://3rjudewaaq2m" path="res://1165.png" id="24_mbmuj"]
+[ext_resource type="Texture2D" uid="uid://5jt06qv5y882" path="res://1193.png" id="25_mbmuj"]
 
 [sub_resource type="Gradient" id="Gradient_e0h62"]
 offsets = PackedFloat32Array(0.018779343, 1)
@@ -107,6 +108,9 @@ animations = [{
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g4v7s"]
 radius = 158.95557
 height = 945.18994
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d0u6y"]
+size = Vector2(111.03529, 138.64865)
 
 [node name="Node2D" type="StaticBody2D" unique_id=1125532503 node_paths=PackedStringArray("player", "spawn_positions")]
 script = ExtResource("1_hopn7")
@@ -221,6 +225,19 @@ texture = ExtResource("24_mbmuj")
 position = Vector2(-7.853282, 60.307693)
 rotation = 1.4173837
 shape = SubResource("CapsuleShape2D_g4v7s")
+
+[node name="Area2D4" type="Area2D" parent="." unique_id=1008115303]
+position = Vector2(-202, 222.00002)
+scale = Vector2(0.2972028, 0.32456142)
+
+[node name="Sprite2D7" type="Sprite2D" parent="Area2D4" unique_id=827581174]
+scale = Vector2(1, 1.0000001)
+texture = ExtResource("25_mbmuj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D4" unique_id=835102873]
+position = Vector2(1.682251, 4.621582)
+scale = Vector2(1, 1.0000001)
+shape = SubResource("RectangleShape2D_d0u6y")
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]

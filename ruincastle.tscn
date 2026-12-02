@@ -130,7 +130,8 @@ position = Vector2(521, 202)
 position = Vector2(-8, -18)
 
 [node name="Area2D3" type="Area2D" parent="." unique_id=568268929]
-position = Vector2(1183, 66)
+position = Vector2(80, 453)
+collision_mask = 2
 script = ExtResource("7_6ksma")
 
 [node name="Sprite2D" type="Sprite2D" parent="Area2D3" unique_id=858985600]
