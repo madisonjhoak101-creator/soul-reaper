@@ -7,6 +7,8 @@
 [ext_resource type="Script" uid="uid://bvr4b1qpqnbp8" path="res://graveyard.gd" id="4_uujvg"]
 [ext_resource type="Texture2D" uid="uid://cp6td1gselp0r" path="res://grave_20261120093925.png" id="6_gsvtp"]
 [ext_resource type="PackedScene" uid="uid://dldppbin41vlo" path="res://graveyardsoul.tscn" id="7_37oy6"]
+[ext_resource type="Texture2D" uid="uid://d4k3eomyfh7ta" path="res://pixil-frame-0.png" id="8_c0g2f"]
+[ext_resource type="Script" uid="uid://bgxfsbgqf72t0" path="res://bolt.gd" id="9_15rbh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6ok5c"]
 size = Vector2(1395, 64.875)
@@ -177,7 +179,17 @@ position = Vector2(591, 78)
 [node name="Node2D" parent="." unique_id=307055421 instance=ExtResource("7_37oy6")]
 position = Vector2(-362, 197)
 
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=1228376556]
+position = Vector2(-407, -176.25)
+scale = Vector2(1, 1.4209876)
+texture = ExtResource("8_c0g2f")
+script = ExtResource("9_15rbh")
+
+[node name="Timer" type="Timer" parent="Sprite2D3" unique_id=1484300487]
+autostart = true
+
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]
 [connection signal="body_entered" from="Area2D2" to="Area2D2" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D2" to="Area2D2" method="_on_body_exited"]
+[connection signal="timeout" from="Sprite2D3/Timer" to="Sprite2D3" method="_on_timer_timeout"]
