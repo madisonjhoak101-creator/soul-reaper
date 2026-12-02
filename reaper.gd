@@ -2,7 +2,7 @@ extends CharacterBody2D
 
 @export var anim_player: AnimatedSprite2D 
 const SPEED = 300.0
-const JUMP_VELOCITY = -400.0
+const JUMP_VELOCITY = -500.0
 
 func swing() -> void:
 	if not anim_player.is_playing():

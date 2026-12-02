@@ -22,6 +22,8 @@
 [ext_resource type="Script" uid="uid://dlytsq70qcx6s" path="res://forest2.gd" id="15_k1cpo"]
 [ext_resource type="Script" uid="uid://b0dmt07hrn73t" path="res://swamp.gd" id="15_kkvbj"]
 [ext_resource type="PackedScene" uid="uid://mqmaywk7bsln" path="res://swampsoul.tscn" id="21_y02kx"]
+[ext_resource type="Script" uid="uid://bdn6u2d4xg2u2" path="res://fish.gd" id="23_la5lh"]
+[ext_resource type="Texture2D" uid="uid://3rjudewaaq2m" path="res://1165.png" id="24_mbmuj"]
 
 [sub_resource type="Gradient" id="Gradient_e0h62"]
 offsets = PackedFloat32Array(0.018779343, 1)
@@ -101,6 +103,10 @@ animations = [{
 "name": &"default",
 "speed": 1.6
 }]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g4v7s"]
+radius = 158.95557
+height = 945.18994
 
 [node name="Node2D" type="StaticBody2D" unique_id=1125532503 node_paths=PackedStringArray("player", "spawn_positions")]
 script = ExtResource("1_hopn7")
@@ -203,7 +209,21 @@ position = Vector2(-9, 219)
 [node name="right" type="Marker2D" parent="spawner" unique_id=328254366]
 position = Vector2(587, 199)
 
+[node name="Area2D3" type="Area2D" parent="." unique_id=1619205900]
+position = Vector2(349, 274)
+scale = Vector2(0.1273353, 0.13265306)
+script = ExtResource("23_la5lh")
+
+[node name="Sprite2D7" type="Sprite2D" parent="Area2D3" unique_id=1874969022]
+texture = ExtResource("24_mbmuj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D3" unique_id=969048133]
+position = Vector2(-7.853282, 60.307693)
+rotation = 1.4173837
+shape = SubResource("CapsuleShape2D_g4v7s")
+
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]
 [connection signal="body_entered" from="Area2D2" to="Area2D2" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D2" to="Area2D2" method="_on_body_exited"]
+[connection signal="area_entered" from="Area2D3" to="Area2D3" method="_on_area_entered"]

@@ -8,6 +8,7 @@
 [ext_resource type="Script" uid="uid://dcmpjd7iabqin" path="res://swamp2.gd" id="6_fhoit"]
 [ext_resource type="Script" uid="uid://blgtc8rg3fpr" path="res://bottle.gd" id="6_sm06w"]
 [ext_resource type="PackedScene" uid="uid://cqnyfyepibir7" path="res://barsoul.tscn" id="7_fhoit"]
+[ext_resource type="Texture2D" uid="uid://bkwompjhwu23m" path="res://1163.png" id="9_47nkn"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
 size = Vector2(1404, 63)
@@ -100,6 +101,11 @@ process_material = SubResource("ParticleProcessMaterial_fhoit")
 
 [node name="right" type="Marker2D" parent="spawner" unique_id=2124648786]
 position = Vector2(524, 215)
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1340807301]
+position = Vector2(-353, 129)
+scale = Vector2(0.06005291, 0.06315008)
+texture = ExtResource("9_47nkn")
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]
