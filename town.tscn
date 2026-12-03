@@ -3,10 +3,13 @@
 [ext_resource type="Texture2D" uid="uid://c7pkwyfm2gy2h" path="res://town.jpg" id="1_e8yg3"]
 [ext_resource type="Script" uid="uid://bslpv4i8c1q0s" path="res://level.gd" id="1_nki3b"]
 [ext_resource type="PackedScene" uid="uid://chmm0wxh2qmlw" path="res://reaper.tscn" id="2_gwqsq"]
+[ext_resource type="PackedScene" uid="uid://b1k1fq52gxk2y" path="res://reaperdialogue.tscn" id="4_fi1dd"]
 [ext_resource type="Script" uid="uid://ywtn7mey2v1b" path="res://area_2d.gd" id="4_gwqsq"]
 [ext_resource type="PackedScene" uid="uid://d0cwfoiilawgw" path="res://townsoul.tscn" id="5_nki3b"]
 [ext_resource type="Texture2D" uid="uid://bxhqrwkq1fxbv" path="res://lost souls_20261120102417.png" id="6_tkreh"]
 [ext_resource type="Texture2D" uid="uid://kqqocgw8ig01" path="res://1186.png" id="7_525j1"]
+[ext_resource type="PackedScene" uid="uid://cliyqdssq0r12" path="res://townsoul2.tscn" id="8_xtgmq"]
+[ext_resource type="PackedScene" uid="uid://c215jhwdr41ca" path="res://speechbubble.tscn" id="10_oghek"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
 size = Vector2(41.25, 240)
@@ -38,6 +41,12 @@ texture = ExtResource("1_e8yg3")
 [node name="Node2D3" parent="." unique_id=1538676072 instance=ExtResource("2_gwqsq")]
 position = Vector2(-604, 204)
 scale = Vector2(0.15, 0.15)
+
+[node name="PanelContainer" parent="Node2D3" unique_id=1097206939 instance=ExtResource("4_fi1dd")]
+offset_left = -606.6666
+offset_top = -1053.3333
+offset_right = 957.48303
+offset_bottom = -790.1256
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=537554167]
 zoom = Vector2(0.82, 0.82)
@@ -82,7 +91,7 @@ texture = ExtResource("6_tkreh")
 shape = SubResource("CapsuleShape2D_g4v7s")
 
 [node name="Area2D3" type="Area2D" parent="." unique_id=1196403000]
-position = Vector2(274.99994, 204.99994)
+position = Vector2(-91.99994, -133)
 scale = Vector2(0.05850541, 0.07968128)
 
 [node name="Sprite2D3" type="Sprite2D" parent="Area2D3" unique_id=475740679]
@@ -92,6 +101,15 @@ texture = ExtResource("7_525j1")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D3" unique_id=1517533230]
 position = Vector2(17.09348, 50.200764)
 shape = SubResource("CapsuleShape2D_yf5fn")
+
+[node name="Node2D2" parent="." unique_id=923795893 instance=ExtResource("8_xtgmq")]
+position = Vector2(201, 251)
+
+[node name="speechbubble" parent="Node2D2" unique_id=611345593 instance=ExtResource("10_oghek")]
+offset_left = -142.0
+offset_top = -138.0
+offset_right = 219.0
+offset_bottom = -93.0
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]

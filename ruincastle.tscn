@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://vg78na4rfmto" path="res://ruin castle.png" id="1_klipk"]
 [ext_resource type="PackedScene" uid="uid://chmm0wxh2qmlw" path="res://reaper.tscn" id="2_klipk"]
 [ext_resource type="PackedScene" uid="uid://blnimb2ub230y" path="res://castlesoulspeech.tscn" id="4_chiao"]
+[ext_resource type="PackedScene" uid="uid://bluli4yafg7yg" path="res://reapercastle.tscn" id="4_k7u7k"]
 [ext_resource type="Script" uid="uid://eonilqr07oy5" path="res://town.gd" id="4_kjgoc"]
 [ext_resource type="Script" uid="uid://bk8pvfsb3q547" path="res://ruincastle.gd" id="4_rum34"]
 [ext_resource type="PackedScene" uid="uid://b5wjd23ojshqx" path="res://ruinsoul.tscn" id="5_kjgoc"]
@@ -18,6 +19,7 @@
 [ext_resource type="Texture2D" uid="uid://d0y37po08rugx" path="res://1182.png" id="16_w5xts"]
 [ext_resource type="Texture2D" uid="uid://br7vrlqrbtoeu" path="res://1184.png" id="17_q55a5"]
 [ext_resource type="Texture2D" uid="uid://edw6pe1gf3dy" path="res://1167.png" id="18_nk6uy"]
+[ext_resource type="PackedScene" uid="uid://cj3p6610nxkcq" path="res://ruinsoul2.tscn" id="19_02qq1"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
 size = Vector2(1404.5, 77)
@@ -99,6 +101,12 @@ shape = SubResource("RectangleShape2D_g4v7s")
 position = Vector2(-581, 214.00002)
 scale = Vector2(0.15, 0.15)
 
+[node name="Control" parent="Node2D2" unique_id=355184703 instance=ExtResource("4_k7u7k")]
+offset_left = -379.99988
+offset_top = -1053.3334
+offset_right = 433.33313
+offset_bottom = -675.1669
+
 [node name="Rain_heavy" type="GPUParticles2D" parent="." unique_id=1057215245]
 material = SubResource("CanvasItemMaterial_klipk")
 amount = 1000
@@ -138,7 +146,7 @@ position = Vector2(521, 202)
 position = Vector2(-8, -18)
 
 [node name="Area2D3" type="Area2D" parent="." unique_id=568268929]
-position = Vector2(80, 453)
+position = Vector2(1172, 64)
 collision_mask = 2
 script = ExtResource("7_6ksma")
 
@@ -249,6 +257,9 @@ shape = SubResource("RectangleShape2D_3gngh")
 position = Vector2(1, -5.9604645e-08)
 scale = Vector2(0.15707964, 0.17259414)
 texture = ExtResource("18_nk6uy")
+
+[node name="Node2D3" parent="." unique_id=460243152 instance=ExtResource("19_02qq1")]
+position = Vector2(-278, 256)
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]

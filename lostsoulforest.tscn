@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dcqg7ytqy36pr"]
+
+[ext_resource type="Script" uid="uid://bgqt0r85rsbkk" path="res://lostsoulforest.gd" id="1_2mvsx"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ok2jr"]
+
+[node name="Control" type="PanelContainer" unique_id=1311283940]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ok2jr")
+script = ExtResource("1_2mvsx")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=141947610]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer" unique_id=580736666]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15

@@ -9,12 +9,15 @@ var dialogue_lines: Array[Dictionary] = [
 	{"speaker": "reaper", "text": "you died in a car accident."},
 	{"speaker": "lostsoul", "text": "who are you."},
 	{"speaker": "reaper", "text": "I am a reaper here to take you to the afterlife."},
-	{"speaker": "lostsoul", "text": "the afterlife I can’t leave I can't be dead I have to get home and take care of my grandpa."},
+	{"speaker": "lostsoul", "text": "the afterlife I can’t leave"},
+	{"speaker": "lostsoul", "text": "I can't be dead:"}, 
+	{"speaker": "lostsoul", "text": "I have to get home and take care of my grandpa."},
 	{"speaker": "reaper", "text": "your grandpa will be fine you are dead and can't stay here."},
-	{"speaker": "lostsoul", "text": "if I don't go back then no   one will take care of him, I am the only one that takes care of him."},
+	{"speaker": "lostsoul", "text": "if I don't go back then no one will take care of him"},
+	{"speaker": "lostsoul", "text": "I am the only one that takes care of him."},
 	{"speaker": "reaper", "text": "if I can find someone to take care of him then will you leave."},
 	{"speaker": "lostsoul", "text": "yeah if he is left with someone to take care of him then I can leave in peace."},
-	{"speaker": "repaer", "text": "where is your grandpa so I can take you to him and you can see that he will be fine."},
+	{"speaker": "reaper", "text": "where is your grandpa so I can take you to him and you can see that he will be fine."},
 	{"speaker": "lostsoul", "text": "he is still at home I was on my way to see him, he lives in the blue house."},
 	]
 

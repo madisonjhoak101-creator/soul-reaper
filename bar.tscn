@@ -3,12 +3,15 @@
 [ext_resource type="Texture2D" uid="uid://b73swcld25iqp" path="res://bar1.jpg" id="1_d4kci"]
 [ext_resource type="Script" uid="uid://bslpv4i8c1q0s" path="res://level.gd" id="1_luqre"]
 [ext_resource type="PackedScene" uid="uid://chmm0wxh2qmlw" path="res://reaper.tscn" id="2_sao2x"]
+[ext_resource type="PackedScene" uid="uid://0h01iylbjpx0" path="res://reaperbar.tscn" id="4_84vuo"]
 [ext_resource type="Texture2D" uid="uid://bg0mj3onog3a6" path="res://Untitled30_20261110180947.png" id="4_fhoit"]
 [ext_resource type="Script" uid="uid://cykr3vq3j7a2a" path="res://bar.gd" id="5_sao2x"]
 [ext_resource type="Script" uid="uid://dcmpjd7iabqin" path="res://swamp2.gd" id="6_fhoit"]
 [ext_resource type="Script" uid="uid://blgtc8rg3fpr" path="res://bottle.gd" id="6_sm06w"]
 [ext_resource type="PackedScene" uid="uid://cqnyfyepibir7" path="res://barsoul.tscn" id="7_fhoit"]
 [ext_resource type="Texture2D" uid="uid://bkwompjhwu23m" path="res://1163.png" id="9_47nkn"]
+[ext_resource type="PackedScene" uid="uid://0ehtg3jvbxym" path="res://barsouldialogue.tscn" id="10_5pmlc"]
+[ext_resource type="PackedScene" uid="uid://bk2g43fm6dfoe" path="res://barsoul2.tscn" id="10_d3clh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
 size = Vector2(1404, 63)
@@ -60,6 +63,12 @@ zoom = Vector2(0.82, 0.82)
 position = Vector2(-567, 220)
 scale = Vector2(0.15, 0.15)
 
+[node name="Control" parent="Node2D3" unique_id=602456934 instance=ExtResource("4_84vuo")]
+offset_left = -413.33325
+offset_top = -1173.3333
+offset_right = 393.8335
+offset_bottom = -708.4999
+
 [node name="Area2D" type="Area2D" parent="." unique_id=1900476353]
 position = Vector2(687, 197)
 script = ExtResource("5_sao2x")
@@ -92,6 +101,12 @@ shape = SubResource("RectangleShape2D_d0u6y")
 [node name="Node2D2" parent="." unique_id=130962387 instance=ExtResource("7_fhoit")]
 position = Vector2(303, 255)
 
+[node name="Control" parent="Node2D2" unique_id=1209108523 instance=ExtResource("10_5pmlc")]
+offset_left = -80.0
+offset_top = -134.0
+offset_right = 78.5
+offset_bottom = -83.5
+
 [node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=815110329]
 position = Vector2(-20.99998, 142)
 scale = Vector2(288.5749, 52.746338)
@@ -115,6 +130,9 @@ texture = ExtResource("9_47nkn")
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="Area2D4" unique_id=1411301851]
 position = Vector2(-24.978027, -7.918457)
 shape = SubResource("RectangleShape2D_3gngh")
+
+[node name="Node2D" parent="." unique_id=961938681 instance=ExtResource("10_d3clh")]
+position = Vector2(-99, 272)
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]

@@ -3,14 +3,17 @@
 [ext_resource type="Script" uid="uid://bslpv4i8c1q0s" path="res://level.gd" id="1_gsvtp"]
 [ext_resource type="Texture2D" uid="uid://2ejjucv7efh3" path="res://graveyard.png" id="1_skvyd"]
 [ext_resource type="PackedScene" uid="uid://chmm0wxh2qmlw" path="res://reaper.tscn" id="2_skvyd"]
+[ext_resource type="PackedScene" uid="uid://deoolw2fuiqba" path="res://reapergrave.tscn" id="4_fg0kj"]
 [ext_resource type="Script" uid="uid://b55jo2j8wfiie" path="res://bar2.gd" id="4_rxxet"]
 [ext_resource type="Script" uid="uid://bvr4b1qpqnbp8" path="res://graveyard.gd" id="4_uujvg"]
 [ext_resource type="Texture2D" uid="uid://cp6td1gselp0r" path="res://grave_20261120093925.png" id="6_gsvtp"]
 [ext_resource type="PackedScene" uid="uid://dldppbin41vlo" path="res://graveyardsoul.tscn" id="7_37oy6"]
 [ext_resource type="Texture2D" uid="uid://d4k3eomyfh7ta" path="res://pixil-frame-0.png" id="8_c0g2f"]
 [ext_resource type="Script" uid="uid://bgxfsbgqf72t0" path="res://bolt.gd" id="9_15rbh"]
+[ext_resource type="PackedScene" uid="uid://bve2kvb7te6er" path="res://gravesoul.tscn" id="9_2772b"]
 [ext_resource type="Texture2D" uid="uid://ctrugkeg6gl4j" path="res://1189.png" id="10_15rbh"]
 [ext_resource type="Texture2D" uid="uid://5bcg1e8vs155" path="res://1187.png" id="11_5vn3g"]
+[ext_resource type="PackedScene" uid="uid://d0x6i4sqhav62" path="res://graveyardsoul2.tscn" id="12_n5y2n"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6ok5c"]
 size = Vector2(1395, 64.875)
@@ -124,10 +127,6 @@ shape = SubResource("RectangleShape2D_c465d")
 [node name="Camera2D" type="Camera2D" parent="." unique_id=312499264]
 zoom = Vector2(0.825, 0.82)
 
-[node name="Node2D2" parent="." unique_id=1538676072 instance=ExtResource("2_skvyd")]
-position = Vector2(-589, 216)
-scale = Vector2(0.15, 0.15)
-
 [node name="CollisionShape2D4" type="CollisionShape2D" parent="." unique_id=593610936]
 position = Vector2(65.75, 259)
 shape = SubResource("RectangleShape2D_67ipm")
@@ -187,6 +186,22 @@ position = Vector2(591, 78)
 [node name="Node2D" parent="." unique_id=307055421 instance=ExtResource("7_37oy6")]
 position = Vector2(-362, 197)
 
+[node name="Control" parent="Node2D" unique_id=1247608302 instance=ExtResource("9_2772b")]
+offset_left = -72.0
+offset_top = -125.0
+offset_right = 77.0
+offset_bottom = -78.0
+
+[node name="Node2D2" parent="." unique_id=1538676072 instance=ExtResource("2_skvyd")]
+position = Vector2(-589, 216)
+scale = Vector2(0.15, 0.15)
+
+[node name="Control" parent="Node2D2" unique_id=196265051 instance=ExtResource("4_fg0kj")]
+offset_left = -426.66656
+offset_top = -1126.6666
+offset_right = 400.50018
+offset_bottom = -708.4999
+
 [node name="Sprite2D3" type="Sprite2D" parent="." unique_id=1228376556]
 position = Vector2(-407, -176.25)
 scale = Vector2(1, 1.4209876)
@@ -219,6 +234,9 @@ texture = ExtResource("11_5vn3g")
 position = Vector2(-5.6140137, 26.908142)
 scale = Vector2(0.99999946, 0.99999946)
 shape = SubResource("RectangleShape2D_d0u6y")
+
+[node name="Node2D3" parent="." unique_id=2103932636 instance=ExtResource("12_n5y2n")]
+position = Vector2(-31, 164)
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]

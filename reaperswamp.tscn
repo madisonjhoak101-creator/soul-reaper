@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cwhdjpd8f36pq"]
+
+[ext_resource type="Script" uid="uid://rke3u06uybu6" path="res://reaperswamp.gd" id="1_2jajn"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g4v7s"]
+
+[node name="Control" type="PanelContainer" unique_id=314515404]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_g4v7s")
+script = ExtResource("1_2jajn")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1234188333]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer" unique_id=1539338494]
+layout_mode = 2
+theme_override_font_sizes/font_size = 90

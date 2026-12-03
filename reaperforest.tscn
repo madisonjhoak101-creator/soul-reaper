@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cf851b1qe60t6"]
+
+[ext_resource type="Script" uid="uid://dayskqkqdnovt" path="res://reaperforst.gd" id="1_stfvu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2mvsx"]
+
+[node name="Control" type="PanelContainer" unique_id=1468528867]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_2mvsx")
+script = ExtResource("1_stfvu")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=443776001]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer" unique_id=336666084]
+layout_mode = 2
+theme_override_font_sizes/font_size = 90

@@ -6,12 +6,20 @@ extends PanelContainer
 @export var owner_name: String = "ruinsoul" 
 
 var dialogue_lines: Array[Dictionary] = [
-	{"speaker": "reaper", "text": "Hey, are you ok?"},
-	{"speaker": "ruinsoul", "text": "I just miss them so much, why me why did I have to die in that fire that night, I feel so alone...."},
-	{"speaker": "reaper", "text": "Hey I know it's hard, but you have to push through, I’m here now and you'll be reunited with them eventually, now let’s get you unbind from that painting and let’s get out of here, ok?"},
-	{"speaker": "ruinsoul", "text": "NO NO I can’t leave I just can’t...... let me stay please"},
-	{"speaker": "reaper", "text": "holding onto the past will only hurt you more and make it worse focus on the now and here let’s get you some where better than this bitter moment hm?"},
-	{"speaker": "ruinsoul", "text": "I....I... I guess your right"},
+		{"speaker": "reaper", "text": "Hey, are you ok?"},
+	{"speaker": "ruinsoul", "text": "I just miss them so much."},
+	{"speaker": "ruinsoul", "text": "why me why did I have to die in that fire that night"},
+	{"speaker": "ruinsoul", "text": "I feel so alone...."},
+	{"speaker": "reaper", "text": "Hey I know it's hard"},
+	{"speaker": "reaper", "text": "but you have to push through"},
+	{"speaker": "reaper", "text": "I’m here now and you'll be reunited with them eventually"}, 
+	{"speaker": "reaper", "text": "now let’s get you unbind from that painting and let’s get out of here"},
+	{"speaker": "reaper", "text": "ok?"},
+	{"speaker": "ruinsoul", "text": "NO NO I can’t leave I just can’t......let me stay please"},
+	{"speaker": "reaper", "text": "holding onto the past will only hurt you more and make it worse"},
+	{"speaker": "reaper", "text": "focus on the now"},
+	{"speaker": "reaper", "text": "here let’s get you some where better than this bitter moment hm?"},
+	{"speaker": "ruinsoul", "text": "I....I...I guess your right"},
 	]
 
 var current_line_index: int = -1 # Start at -1 so the first press goes to 0

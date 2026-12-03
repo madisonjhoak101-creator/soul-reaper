@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://6dpp3n6aarkm" path="res://793.png" id="1_q7rth"]
 [ext_resource type="PackedScene" uid="uid://chmm0wxh2qmlw" path="res://reaper.tscn" id="3_fews0"]
 [ext_resource type="Texture2D" uid="uid://cm0qtkcg4n8i2" path="res://fog.png" id="4_hhy7r"]
+[ext_resource type="PackedScene" uid="uid://cwhdjpd8f36pq" path="res://reaperswamp.tscn" id="4_ko7ev"]
 [ext_resource type="Texture2D" uid="uid://batnut0kutwhl" path="res://841.png" id="5_n40g6"]
 [ext_resource type="Texture2D" uid="uid://bnagmpv3vvu2g" path="res://842.png" id="6_i5ll4"]
 [ext_resource type="Texture2D" uid="uid://cjfm1ji2ngauk" path="res://927.png" id="6_y02kx"]
@@ -22,9 +23,11 @@
 [ext_resource type="Script" uid="uid://dlytsq70qcx6s" path="res://forest2.gd" id="15_k1cpo"]
 [ext_resource type="Script" uid="uid://b0dmt07hrn73t" path="res://swamp.gd" id="15_kkvbj"]
 [ext_resource type="PackedScene" uid="uid://mqmaywk7bsln" path="res://swampsoul.tscn" id="21_y02kx"]
+[ext_resource type="PackedScene" uid="uid://cxc5bmoc4xmig" path="res://swampsouldialogue.tscn" id="23_27tfn"]
 [ext_resource type="Script" uid="uid://bdn6u2d4xg2u2" path="res://fish.gd" id="23_la5lh"]
 [ext_resource type="Texture2D" uid="uid://3rjudewaaq2m" path="res://1165.png" id="24_mbmuj"]
 [ext_resource type="Texture2D" uid="uid://5jt06qv5y882" path="res://1193.png" id="25_mbmuj"]
+[ext_resource type="PackedScene" uid="uid://cj3p6610nxkcq" path="res://ruinsoul2.tscn" id="26_dxc45"]
 
 [sub_resource type="Gradient" id="Gradient_e0h62"]
 offsets = PackedFloat32Array(0.018779343, 1)
@@ -126,6 +129,12 @@ texture = ExtResource("1_q7rth")
 position = Vector2(-622, 178)
 scale = Vector2(0.15, 0.15)
 
+[node name="Control" parent="Node2D3" unique_id=314515404 instance=ExtResource("4_ko7ev")]
+offset_left = -359.9999
+offset_top = -1000.0
+offset_right = 406.6666
+offset_bottom = -666.6667
+
 [node name="Camera2D" type="Camera2D" parent="." unique_id=43967626]
 zoom = Vector2(0.82, 0.82)
 
@@ -208,6 +217,12 @@ speed_scale = 1.5
 [node name="Node2D" parent="." unique_id=1787512365 instance=ExtResource("21_y02kx")]
 position = Vector2(-9, 219)
 
+[node name="Control" parent="Node2D" unique_id=1241367743 instance=ExtResource("23_27tfn")]
+offset_left = -54.0
+offset_top = -126.0
+offset_right = 54.5
+offset_bottom = -84.0
+
 [node name="spawner" type="Node2D" parent="." unique_id=242304499]
 
 [node name="right" type="Marker2D" parent="spawner" unique_id=328254366]
@@ -238,6 +253,9 @@ texture = ExtResource("25_mbmuj")
 position = Vector2(1.682251, 4.621582)
 scale = Vector2(1, 1.0000001)
 shape = SubResource("RectangleShape2D_d0u6y")
+
+[node name="Node2D2" parent="." unique_id=460243152 instance=ExtResource("26_dxc45")]
+position = Vector2(-310, 224)
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]

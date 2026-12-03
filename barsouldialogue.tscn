@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://0ehtg3jvbxym"]
+
+[ext_resource type="Script" uid="uid://bxynp24wlsjtd" path="res://barsouldialogue.gd" id="1_lmb3e"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g4v7s"]
+
+[node name="Control" type="PanelContainer" unique_id=1209108523]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_g4v7s")
+script = ExtResource("1_lmb3e")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1629579962]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer" unique_id=994351413]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15

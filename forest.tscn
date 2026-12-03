@@ -4,11 +4,13 @@
 [ext_resource type="Texture2D" uid="uid://bjrvoxi8n8rnx" path="res://new forest.png" id="1_uq144"]
 [ext_resource type="PackedScene" uid="uid://chmm0wxh2qmlw" path="res://reaper.tscn" id="2_stcry"]
 [ext_resource type="Script" uid="uid://di1ayptqw3jas" path="res://ruin2.gd" id="4_mvm06"]
+[ext_resource type="PackedScene" uid="uid://cf851b1qe60t6" path="res://reaperforest.tscn" id="4_s4ejc"]
 [ext_resource type="Script" uid="uid://bfd7of5ymjro5" path="res://tranisition_forest.gd" id="4_vmuxp"]
 [ext_resource type="PackedScene" uid="uid://dbjjnhaj2jpr4" path="res://forestsoul.tscn" id="6_8im6m"]
 [ext_resource type="PackedScene" uid="uid://cce4grw3ksukt" path="res://forestsoul2.tscn" id="7_dvh0n"]
 [ext_resource type="Script" uid="uid://c4o8baxr8h1l5" path="res://braclet.gd" id="8_5rndp"]
 [ext_resource type="Texture2D" uid="uid://bcqn40vhf02tu" path="res://1159.png" id="8_d8dn4"]
+[ext_resource type="PackedScene" uid="uid://dcqg7ytqy36pr" path="res://lostsoulforest.tscn" id="8_m3mdi"]
 [ext_resource type="Texture2D" uid="uid://yri70qitbsle" path="res://1161.png" id="10_bw3fi"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_stcry"]
@@ -51,6 +53,12 @@ texture = ExtResource("1_uq144")
 position = Vector2(-591, 221.00002)
 scale = Vector2(0.15, 0.15)
 
+[node name="Control" parent="Node2D2" unique_id=1468528867 instance=ExtResource("4_s4ejc")]
+offset_left = -386.66656
+offset_top = -973.3334
+offset_right = 433.83344
+offset_bottom = -651.3335
+
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1102965005]
 zoom = Vector2(0.82, 0.825)
 
@@ -88,6 +96,12 @@ position = Vector2(517, 178)
 
 [node name="Node2D3" parent="." unique_id=849984018 instance=ExtResource("6_8im6m")]
 position = Vector2(-145, 260)
+
+[node name="Control" parent="Node2D3" unique_id=1311283940 instance=ExtResource("8_m3mdi")]
+offset_left = -41.0
+offset_top = -118.0
+offset_right = 68.0
+offset_bottom = -78.0
 
 [node name="Node2D" parent="." unique_id=555352110 instance=ExtResource("7_dvh0n")]
 position = Vector2(256, 269)
