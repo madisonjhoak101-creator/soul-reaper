@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://61u0ml3ghlmx"
+path="res://.godot/imported/Matthew C. Wright - Peaceful Royalty Free Piano - _A Cold December Night_.mp3-a84967c7a9f3ccf658caeece07119116.mp3str"
+
+[deps]
+
+source_file="res://Matthew C. Wright - Peaceful Royalty Free Piano - _A Cold December Night_.mp3"
+dest_files=["res://.godot/imported/Matthew C. Wright - Peaceful Royalty Free Piano - _A Cold December Night_.mp3-a84967c7a9f3ccf658caeece07119116.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
