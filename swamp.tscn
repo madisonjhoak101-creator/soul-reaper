@@ -23,7 +23,6 @@
 [ext_resource type="Script" uid="uid://dlytsq70qcx6s" path="res://forest2.gd" id="15_k1cpo"]
 [ext_resource type="Script" uid="uid://b0dmt07hrn73t" path="res://swamp.gd" id="15_kkvbj"]
 [ext_resource type="PackedScene" uid="uid://mqmaywk7bsln" path="res://swampsoul.tscn" id="21_y02kx"]
-[ext_resource type="PackedScene" uid="uid://cxc5bmoc4xmig" path="res://swampsouldialogue.tscn" id="23_27tfn"]
 [ext_resource type="Script" uid="uid://bdn6u2d4xg2u2" path="res://fish.gd" id="23_la5lh"]
 [ext_resource type="Texture2D" uid="uid://3rjudewaaq2m" path="res://1165.png" id="24_mbmuj"]
 [ext_resource type="Texture2D" uid="uid://5jt06qv5y882" path="res://1193.png" id="25_mbmuj"]
@@ -216,12 +215,6 @@ speed_scale = 1.5
 
 [node name="Node2D" parent="." unique_id=1787512365 instance=ExtResource("21_y02kx")]
 position = Vector2(-9, 219)
-
-[node name="Control" parent="Node2D" unique_id=1241367743 instance=ExtResource("23_27tfn")]
-offset_left = -54.0
-offset_top = -126.0
-offset_right = 54.5
-offset_bottom = -84.0
 
 [node name="spawner" type="Node2D" parent="." unique_id=242304499]
 

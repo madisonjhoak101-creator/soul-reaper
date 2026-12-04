@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://d0cwfoiilawgw" path="res://townsoul.tscn" id="5_nki3b"]
 [ext_resource type="Texture2D" uid="uid://bxhqrwkq1fxbv" path="res://lost souls_20261120102417.png" id="6_tkreh"]
 [ext_resource type="Texture2D" uid="uid://kqqocgw8ig01" path="res://1186.png" id="7_525j1"]
+[ext_resource type="PackedScene" uid="uid://qtr4512ej2uj" path="res://twonsoul2dialogue.tscn" id="7_mqebe"]
 [ext_resource type="PackedScene" uid="uid://cliyqdssq0r12" path="res://townsoul2.tscn" id="8_xtgmq"]
 [ext_resource type="PackedScene" uid="uid://c215jhwdr41ca" path="res://speechbubble.tscn" id="10_oghek"]
 
@@ -78,6 +79,12 @@ shape = SubResource("RectangleShape2D_d0u6y")
 
 [node name="Node2D" parent="." unique_id=1641699941 instance=ExtResource("5_nki3b")]
 position = Vector2(-65, 244)
+
+[node name="Control" parent="Node2D" unique_id=1183305206 instance=ExtResource("7_mqebe")]
+offset_left = -70.0
+offset_top = -134.0
+offset_right = 71.5
+offset_bottom = -77.0
 
 [node name="Area2D2" type="Area2D" parent="." unique_id=106905110]
 position = Vector2(75, 212)
