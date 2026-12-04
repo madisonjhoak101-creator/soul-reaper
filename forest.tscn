@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://bcqn40vhf02tu" path="res://1159.png" id="8_d8dn4"]
 [ext_resource type="PackedScene" uid="uid://dcqg7ytqy36pr" path="res://lostsoulforest.tscn" id="8_m3mdi"]
 [ext_resource type="Texture2D" uid="uid://yri70qitbsle" path="res://1161.png" id="10_bw3fi"]
+[ext_resource type="PackedScene" uid="uid://coowcecm5llwl" path="res://forestsoul2dialogue.tscn" id="10_ok2jr"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_stcry"]
 size = Vector2(1405, 55)
@@ -105,6 +106,12 @@ offset_bottom = -78.0
 
 [node name="Node2D" parent="." unique_id=555352110 instance=ExtResource("7_dvh0n")]
 position = Vector2(256, 269)
+
+[node name="Control" parent="Node2D" unique_id=524310155 instance=ExtResource("10_ok2jr")]
+offset_left = -39.0
+offset_top = -133.0
+offset_right = 63.5
+offset_bottom = -81.5
 
 [node name="Area2D3" type="Area2D" parent="." unique_id=1179275922]
 position = Vector2(978, 487)

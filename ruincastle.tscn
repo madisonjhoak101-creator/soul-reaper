@@ -20,6 +20,7 @@
 [ext_resource type="Texture2D" uid="uid://br7vrlqrbtoeu" path="res://1184.png" id="17_q55a5"]
 [ext_resource type="Texture2D" uid="uid://edw6pe1gf3dy" path="res://1167.png" id="18_nk6uy"]
 [ext_resource type="PackedScene" uid="uid://cj3p6610nxkcq" path="res://ruinsoul2.tscn" id="19_02qq1"]
+[ext_resource type="PackedScene" uid="uid://sg577rkvdn0p" path="res://castlesoul2.tscn" id="21_rafwa"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
 size = Vector2(1404.5, 77)
@@ -260,6 +261,12 @@ texture = ExtResource("18_nk6uy")
 
 [node name="Node2D3" parent="." unique_id=460243152 instance=ExtResource("19_02qq1")]
 position = Vector2(-278, 256)
+
+[node name="Control" parent="Node2D3" unique_id=481677845 instance=ExtResource("21_rafwa")]
+offset_left = -57.0
+offset_top = -126.0
+offset_right = 61.0
+offset_bottom = -72.5
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]

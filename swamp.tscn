@@ -24,9 +24,11 @@
 [ext_resource type="Script" uid="uid://b0dmt07hrn73t" path="res://swamp.gd" id="15_kkvbj"]
 [ext_resource type="PackedScene" uid="uid://mqmaywk7bsln" path="res://swampsoul.tscn" id="21_y02kx"]
 [ext_resource type="Script" uid="uid://bdn6u2d4xg2u2" path="res://fish.gd" id="23_la5lh"]
+[ext_resource type="PackedScene" uid="uid://cxc5bmoc4xmig" path="res://swampsouldialogue.tscn" id="24_ko7ev"]
 [ext_resource type="Texture2D" uid="uid://3rjudewaaq2m" path="res://1165.png" id="24_mbmuj"]
 [ext_resource type="Texture2D" uid="uid://5jt06qv5y882" path="res://1193.png" id="25_mbmuj"]
 [ext_resource type="PackedScene" uid="uid://cj3p6610nxkcq" path="res://ruinsoul2.tscn" id="26_dxc45"]
+[ext_resource type="PackedScene" uid="uid://bpq2js7sqpe8r" path="res://swampsoul2dialogue.tscn" id="29_h418m"]
 
 [sub_resource type="Gradient" id="Gradient_e0h62"]
 offsets = PackedFloat32Array(0.018779343, 1)
@@ -216,6 +218,12 @@ speed_scale = 1.5
 [node name="Node2D" parent="." unique_id=1787512365 instance=ExtResource("21_y02kx")]
 position = Vector2(-9, 219)
 
+[node name="Control" parent="Node2D" unique_id=547183052 instance=ExtResource("24_ko7ev")]
+offset_left = -46.0
+offset_top = -129.0
+offset_right = 43.0
+offset_bottom = -84.5
+
 [node name="spawner" type="Node2D" parent="." unique_id=242304499]
 
 [node name="right" type="Marker2D" parent="spawner" unique_id=328254366]
@@ -249,6 +257,12 @@ shape = SubResource("RectangleShape2D_d0u6y")
 
 [node name="Node2D2" parent="." unique_id=460243152 instance=ExtResource("26_dxc45")]
 position = Vector2(-310, 224)
+
+[node name="Control" parent="Node2D2" unique_id=1796628397 instance=ExtResource("29_h418m")]
+offset_left = -38.0
+offset_top = -113.0
+offset_right = 41.5
+offset_bottom = -73.5
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]

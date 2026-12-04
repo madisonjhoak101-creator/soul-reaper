@@ -2,16 +2,16 @@ extends PanelContainer
 
 @onready var label: Label = $MarginContainer/Label
 # Set this to "reaper" on Reaper's bubble, and "lostsoul" on Lost Soul's bubble in the Inspector
-@export var owner_name: String = "swampsoul" 
+@export var owner_name: String = "townsoul" 
 
 var dialogue_lines: Array[Dictionary] = [
-	{"speaker": "reaper", "text": "Hey old man are you lost out here or something?"},
-	{"speaker": "swampsoul", "text": "NO DADGUMIT I’m trying to find this stupid creature has been eating all my fish!!!!!!!"},
-	{"speaker": "reaper", "text": "what did it look like old man"},
-	{"speaker": "swampsoul", "text": "OH HO IT WAS THE BIGGEST OYSTER YOUVE EVER SEEN YOU WOULDNT BELEIVE IT"},
-	{"speaker": "reaper", "text": "an oyster....how strange...A giant one at that"},
-	{"speaker": "swampsoul", "text": "You should have seen it and I aint going with you nowhere until I get this darn gum thing missy"},
-	{"speaker": "swampsoul", "text": "OOOOOO DOGGY THIS IS THE BEST DAY OF MY LIFE YOU CAN TAKE ME ANYWHERE MS REAPER"}
+{"speaker": "reaper", "text": "Hey old man are you lost out here or something"},
+{"speaker": "swampsoul", "text": "NO DADGUMIT I’m trying to find this stupid creature has been eating all my fish!!!!!!!"},
+{"speaker": "reaper", "text": "what did it look like old man"},
+{"speaker": "swampsoul", "text": "OH HO IT WAS THE BIGGEST OYSTER YOUVE EVER SEEN YOU WOULDNT BELEIVE IT"},
+{"speaker": "reaper", "text": "an oyster....how strange...A giant one at that"},
+{"speaker": "swampsoul", "text": "You should have seen it and I aint going with you nowhere until I get this darn gum thing missy"},
+{"speaker": "swampsoul", "text": "OOOOOO DOGGY THIS IS THE BEST DAY OF MY LIFE YOU CAN TAKE ME ANYWHERE MS REAPER'"}
 	]
 
 var current_line_index: int = -1 # Start at -1 so the first press goes to 0

@@ -8,7 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://d0cwfoiilawgw" path="res://townsoul.tscn" id="5_nki3b"]
 [ext_resource type="Texture2D" uid="uid://bxhqrwkq1fxbv" path="res://lost souls_20261120102417.png" id="6_tkreh"]
 [ext_resource type="Texture2D" uid="uid://kqqocgw8ig01" path="res://1186.png" id="7_525j1"]
-[ext_resource type="PackedScene" uid="uid://qtr4512ej2uj" path="res://twonsoul2dialogue.tscn" id="7_mqebe"]
+[ext_resource type="PackedScene" uid="uid://qtr4512ej2uj" path="res://townsoul2dialogue.tscn" id="7_mqebe"]
 [ext_resource type="PackedScene" uid="uid://cliyqdssq0r12" path="res://townsoul2.tscn" id="8_xtgmq"]
 [ext_resource type="PackedScene" uid="uid://c215jhwdr41ca" path="res://speechbubble.tscn" id="10_oghek"]
 
@@ -44,10 +44,10 @@ position = Vector2(-604, 204)
 scale = Vector2(0.15, 0.15)
 
 [node name="PanelContainer" parent="Node2D3" unique_id=1097206939 instance=ExtResource("4_fi1dd")]
-offset_left = -606.6666
-offset_top = -1053.3333
-offset_right = 957.48303
-offset_bottom = -790.1256
+offset_left = -346.66663
+offset_top = -973.33325
+offset_right = 306.66638
+offset_bottom = -710.1256
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=537554167]
 zoom = Vector2(0.82, 0.82)
@@ -113,10 +113,10 @@ shape = SubResource("CapsuleShape2D_yf5fn")
 position = Vector2(201, 251)
 
 [node name="speechbubble" parent="Node2D2" unique_id=611345593 instance=ExtResource("10_oghek")]
-offset_left = -142.0
-offset_top = -138.0
-offset_right = 219.0
-offset_bottom = -93.0
+offset_left = -46.0
+offset_top = -124.0
+offset_right = 67.0
+offset_bottom = -79.0
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]

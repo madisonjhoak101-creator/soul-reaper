@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bpq2js7sqpe8r"]
+
+[ext_resource type="Script" uid="uid://6jrv3uihfx2q" path="res://swampsoul2.gd" id="1_qmd7h"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g4v7s"]
+
+[node name="Control" type="PanelContainer" unique_id=1796628397]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_g4v7s")
+script = ExtResource("1_qmd7h")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=209304255]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer" unique_id=1829626812]
+layout_mode = 2

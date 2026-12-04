@@ -12,7 +12,8 @@ var dialogue_lines: Array[Dictionary] = [
 	{"speaker": "reaper", "text": "hey buddy can you hear me?"},
 	{"speaker": "townsoul", "text": "OH for gods sake"},
 	{"speaker": "townsoul", "text": "WOAH WHAT THE HECK, those were my favorite headphones"},
-	{"speaker": "reaper", "text": "yeah well I’ve been yelling at you for the past couple minutes, and there were probably the reason why you got hit"},
+	{"speaker": "reaper", "text": "yeah well I’ve been yelling at you for the past couple minutes"},
+	{"speaker": "reaper", "text": "and there were probably the reason why you got hit"},
 	{"speaker": "reaper", "text": "well, you seem fine now come on let’s get you out of here"}
 	]
 

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://coowcecm5llwl"]
+
+[ext_resource type="Script" uid="uid://suy3f32yqua4" path="res://forestsoul_2_dialogue.gd" id="1_rjtpi"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g4v7s"]
+
+[node name="Control" type="PanelContainer" unique_id=524310155]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_g4v7s")
+script = ExtResource("1_rjtpi")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1414541455]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer" unique_id=98769586]
+layout_mode = 2
