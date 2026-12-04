@@ -2,59 +2,9 @@
 
 [ext_resource type="Texture2D" uid="uid://cnn6put4yrygf" path="res://944.png" id="1_lgwab"]
 
-[sub_resource type="GDScript" id="GDScript_p03d0"]
-script/source = "extends PanelContainer
+[node name="Node2D" type="CharacterBody2D" unique_id=480061812]
 
-@onready var label: Label = $MarginContainer/Label
-# Set this to \"reaper\" on Reaper's bubble, and \"lostsoul\" on Lost Soul's bubble in the Inspector
-@export var owner_name: String = \"swampsoul\" 
-
-var dialogue_lines: Array[Dictionary] = [
-{\"speaker\": \"reaper\", \"text\": \"Oh wow I just talked to an old man here, he never mentioned someone helping him though......\"},
-{\"speaker\": \"swampsoul\", \"text\": \"That bastard I fell in the water and he knew I couldn’t swim\"},
-{\"speaker\": \"reaper\", \"text\": \"woah now calm down there\"},
-{\"speaker\": \"swampsoul\", \"text\": \"HE WAS SO FOCUSED ON THAT STUPID MONSTER HE DIDNT CARE\"},
-{\"speaker\": \"swampsoul\", \"text\": \"now I’m stuck here because of his stupid hook on my hat that I can’t get off\"},
-{\"speaker\": \"swampsoul\", \"text\": \"OW!!!\"},
-{\"speaker\": \"reaper\", \"text\": \"here let me help you with that and I’ll get you out of this watery abyss\"}
-	]
-
-var current_line_index: int = -1 # Start at -1 so the first press goes to 0
-
-func _ready() -> void:
-	visible = false
-
-func _unhandled_input(event: InputEvent) -> void:
-	if event.is_action_pressed(\"interact\"):
-		advance_dialogue()
-
-func advance_dialogue() -> void:
-	current_line_index += 1
-	
-	if current_line_index < dialogue_lines.size():
-		show_dialogue(dialogue_lines[current_line_index])
-	else:
-		hide_dialogue()
-
-func show_dialogue(line_data: Dictionary) -> void:
-	# Only show THIS bubble if this character is the current speaker
-	if line_data[\"speaker\"] == owner_name:
-		label.text = line_data[\"text\"]
-		visible = true
-	else:
-		visible = false
-
-func hide_dialogue() -> void:
-	visible = false
-	current_line_index = -1
-"
-
-[node name="Node2D" type="CharacterBody2D" unique_id=871417321]
-script = SubResource("GDScript_p03d0")
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1514065341]
-position = Vector2(2.3749967, -6.4999995)
-scale = Vector2(0.0909987, 0.1017075)
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1724209427]
+position = Vector2(0.5, -5.499999)
+scale = Vector2(0.08541392, 0.09725316)
 texture = ExtResource("1_lgwab")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1415749767]

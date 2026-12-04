@@ -12,7 +12,23 @@ var dialogue_lines: Array[Dictionary] = [
 	{"speaker": "reaper", "text": "there is already enough flies in here as is"},
 	{"speaker": "barsoul", "text": "no I promise please, just that bottle on the counter there please, I need it"},
 	{"speaker": "reaper", "text": "alright come on we are going now, no more arguing"},
-	{"speaker": "barsoul", "text": "alright fine fine"}
+	{"speaker": "barsoul", "text": "alright fine fine"},
+	{"speaker": "barsoul2", "text": "why do I feel so bad"},
+	{"speaker": "repaer", "text": "your drink was poisoned and you drank it"},
+	{"speaker": " barsoul2", "text": "what I told my friend to watch my drink when I went to the bathroom"},
+	{"speaker": "reaper", "text": "well while you were gone someone put poison in your drink"},
+	{"speaker": "reaper", "text": "that is why you felt bad and went outside"},
+	{"speaker": "barsoul2", "text": "so, what are you doing here"},
+	{"speaker": "reaper", "text": "I am here to take you to the afterlife are you ready to go"},
+	{"speaker": "barsoul2", "text": "do my friends know what happened to me"},
+	{"speaker": "reaper", "text": "not at the moment"},
+	{"speaker": "reaper", "text": "but when your body is inspected"},
+	{"speaker": "reaper", "text": "they will find out when the results come back on how you died"},
+	{"speaker": "barsoul2", "text": "ok, well as long as they find out then I’m ready."},
+	{"speaker": "barsoul2", "text": "What do I have to do to leave with you"},
+	{"speaker": "reaper", "text": "what are you attached to"},
+	{"speaker": "reaper", "text": "you have to be attached to something that made you stay"},
+	{"speaker": "barsoul2", "text": ": I am attached to a ring my boyfriend gave me it should still be here somewhere"}
 	]
 
 var current_line_index: int = -1 # Start at -1 so the first press goes to 0

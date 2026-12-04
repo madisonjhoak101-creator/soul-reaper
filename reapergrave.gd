@@ -13,7 +13,18 @@ var dialogue_lines: Array[Dictionary] = [
 	{"speaker": "reaper", "text": "ones I find what made you stay attached to earth first then you can go see him."},
 	{"speaker": "repaer", "text": "What are you attached to"},
 	{"speaker": "gravesoul", "text": "I am attached to the last thing my grandpa gave me to remember him"},
-	{"speaker": "gravesoul", "text": "it is on my body"}
+	{"speaker": "gravesoul", "text": "it is on my body"},
+	{"speaker": "gravesoul2", "text": "HELLO CAN ANYONE HERE ME"},
+	{"speaker": "reaper", "text": "hi why are you calling out"},
+	{"speaker": "gravsoul2", "text": "I am stuck in a grave and need someone to get me out"},
+	{"speaker": "reaper", "text": "you are dead, so you are no longer stuck"},
+	{"speaker": "gravesoul2", "text": "what, I can't be dead. What happened"},
+	{"speaker": "reaper", "text": "you were walking to your loved one’s grave when you fell into a open grave and where stuck you called out for hours"}, 
+	{"speaker": "reaper", "text": "but no one came, and you died from hunger"},
+	{"speaker": "gravesoul2", "text": " so, what happens now"},
+	{"speaker": "reaper", "text": "now I can take you to the afterlife once I know what is keeping you here still"},
+	{"speaker": "gravesoul2", "text": "I am attached to a book I had brought to read to my loved one"},
+	{"speaker": "gravesoul", "text": "it should still be in the grave I fell into"}
 	]
 
 var current_line_index: int = -1 # Start at -1 so the first press goes to 0

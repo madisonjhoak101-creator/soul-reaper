@@ -147,7 +147,7 @@ position = Vector2(521, 202)
 position = Vector2(-8, -18)
 
 [node name="Area2D3" type="Area2D" parent="." unique_id=568268929]
-position = Vector2(1172, 64)
+position = Vector2(86, 63)
 collision_mask = 2
 script = ExtResource("7_6ksma")
 

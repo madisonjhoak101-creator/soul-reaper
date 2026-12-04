@@ -6,7 +6,7 @@ extends PanelContainer
 @export var owner_name: String = "ruinsoul" 
 
 var dialogue_lines: Array[Dictionary] = [
-		{"speaker": "reaper", "text": "Hey, are you ok?"},
+	{"speaker": "reaper", "text": "Hey, are you ok?"},
 	{"speaker": "ruinsoul", "text": "I just miss them so much."},
 	{"speaker": "ruinsoul", "text": "why me why did I have to die in that fire that night"},
 	{"speaker": "ruinsoul", "text": "I feel so alone...."},
@@ -20,6 +20,16 @@ var dialogue_lines: Array[Dictionary] = [
 	{"speaker": "reaper", "text": "focus on the now"},
 	{"speaker": "reaper", "text": "here let’s get you some where better than this bitter moment hm?"},
 	{"speaker": "ruinsoul", "text": "I....I...I guess your right"},
+	{"speaker": "castlesoul", "text": "why is it so smoky in here"},
+	{"speaker": "reaper", "text": "hi, you died in a burning building"},
+	{"speaker": "castlesoul", "text": "aaah who said that"},
+	{"speaker": "reaper", "text": "I am a reaper here to take you to the afterlife"},
+	{"speaker": "castlesoul", "text": "oh, well can you help me out I can’t see anything"},
+	{"speaker": "reaper", "text": "I can help you but I first need to know what is keeping you here"},
+	{"speaker": "castlesoul", "text": "I am attached to a radio"},
+	{"speaker": "castlesoul", "text": "I was using it to communicate with the people outside to tell me where I had to go to find the lttle girl"}, 
+	{"speaker": "castlesoul", "text": "But I lost it on my way back out"},
+	{"speaker": "reaper", "text": "ok, I can find it, you stay here then I can take you to the afterlife"}
 	]
 
 var current_line_index: int = -1 # Start at -1 so the first press goes to 0

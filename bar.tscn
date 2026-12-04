@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://bkwompjhwu23m" path="res://1163.png" id="9_47nkn"]
 [ext_resource type="PackedScene" uid="uid://0ehtg3jvbxym" path="res://barsouldialogue.tscn" id="10_5pmlc"]
 [ext_resource type="PackedScene" uid="uid://bk2g43fm6dfoe" path="res://barsoul2.tscn" id="10_d3clh"]
+[ext_resource type="PackedScene" uid="uid://d01gmqf05hj15" path="res://barsoul2dialogue.tscn" id="13_tglx6"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
 size = Vector2(1404, 63)
@@ -133,6 +134,12 @@ shape = SubResource("RectangleShape2D_3gngh")
 
 [node name="Node2D" parent="." unique_id=961938681 instance=ExtResource("10_d3clh")]
 position = Vector2(-99, 272)
+
+[node name="Control" parent="Node2D" unique_id=108548878 instance=ExtResource("13_tglx6")]
+offset_left = -56.0
+offset_top = -134.0
+offset_right = 59.5
+offset_bottom = -85.5
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]

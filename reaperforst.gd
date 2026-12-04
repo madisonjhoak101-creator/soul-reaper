@@ -14,7 +14,19 @@ var dialogue_lines: Array[Dictionary] = [
 	{"speaker": "reaper", "text": "you have to let go little one"},
 	{"speaker": "reaper", "text": "I promise the pain that dwells now cannot compare to the joy that’s coming"},
 	{"speaker": "forestsoul", "text": "fine but I can’t seem to get it off can you help me?"},
-	{"speaker": "forestsoul", "text": "I I feel free now....thank you"}
+	{"speaker": "forestsoul", "text": "I I feel free now....thank you"},
+	{"speaker": "forestsoul2", "text": ": They woke up to find that they can see their body laying down"},
+	{"speaker": "forestsoul2", "text": "why can I see myself sleeping, what happened to me"},
+	{"speaker": "repaer", "text": "you died last night when a branch hit you"},
+	{"speaker": "forestsoul2", "text": "who are you and how do you know how I died"},
+	{"speaker": "repaer", "text": "I am a reaper and I’m here to take you to the afterlife"},
+	{"speaker": "forestsoul2", "text": "reaper, afterlife what happened"},
+	{"speaker": "repaer", "text": "there was a really bad storm last night and lighting hit a tree and a branch hit you and killed you"},
+	{"speaker": "reaper", "text": "so you are dead and I am here to take you to the afterlife"},
+	{"speaker": "reaper", "text": "are you ready to go"},
+	{"speaker": "forestsoul2", "text": "yeah I am ready to leave"},
+	{"speaker": "reaper", "text": "what are you attached to so you are able to leave"},
+	{"speaker": "forestsoul2", "text": "I am attached to a necklace I don't remember where it is"}
 	]
 
 var current_line_index: int = -1 # Start at -1 so the first press goes to 0

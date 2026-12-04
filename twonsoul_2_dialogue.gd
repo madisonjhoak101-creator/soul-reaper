@@ -2,18 +2,33 @@ extends PanelContainer
 
 @onready var label: Label = $MarginContainer/Label
 # Set this to "reaper" on Reaper's bubble, and "lostsoul" on Lost Soul's bubble in the Inspector
-@export var owner_name: String = "townsoul" 
+@export var owner_name: String = "townsoul2" 
 
 var dialogue_lines: Array[Dictionary] = [
-	{"speaker": "reaper", "text": "oof"},
-	{"speaekr": "reaper", "text": "great another drunk driving victim"},
-	{"spaeker": "reaper", "text": "poor soul"},
-	{"speaker": "repaer", "text": "I hope those souls I found at the bar had nothing to do with this"}, 
+	{"speaker": "townsoul", "text": "what happened my head hurts so much."},
+	{"speaker": "reaper", "text": "you died in a car accident."},
+	{"speaker": "townsoul", "text": "who are you."},
+	{"speaker": "reaper", "text": "I am a reaper here to take you to the afterlife."},
+	{"speaker": "townsoul", "text": "the afterlife I can’t leave"},
+	{"speaker": "townsoul", "text": "I can't be dead:"}, 
+	{"speaker": "townsoul", "text": "I have to get home and take care of my grandpa."},
+	{"speaker": "reaper", "text": "your grandpa will be fine you are dead and can't stay here."},
+	{"speaker": "townsoul", "text": "if I don't go back then no one will take care of him"},
+	{"speaker": "townsoul", "text": "I am the only one that takes care of him."},
+	{"speaker": "reaper", "text": "if I can find someone to take care of him then will you leave."},
+	{"speaker": "townsoul", "text": "yeah if he is left with someone to take care of him then I can leave in peace."},
+	{"speaker": "reaper", "text": "where is your grandpa so I can take you to him and you can see that he will be fine."},
+	{"speaker": "townsoul", "text": "he is still at home I was on my way to see him, he lives in the blue house."},
+	{"speaker": "reaper", "text": "oof, great another drunk driving victim"},
+	{"speaker": "reaper", "text": "poor soul, I hope those souls I found at the bar had nothing to do with this"}, 
 	{"speaker": "reaper", "text": "hey buddy can you hear me?"},
-	{"speaker": "townsoul", "text": "OH for gods sake"},
-	{"speaker": "townsoul", "text": "WOAH WHAT THE HECK, those were my favorite headphones"},
-	{"speaker": "reaper", "text": "yeah well I’ve been yelling at you for the past couple minutes"},
+	{"speaker": "townsoul2", "text": "(has headphones on and unable to hear)"},
+	{"speaker": "reaper", "text": "(takes headphones)"},
+	{"speaker": "townsoul2", "text": "OH for gods sake"},
+	{"speaker": "townsol2", "text": "WOAH WHAT THE HECK, those are my favorite headphones"},
+	{"speaker": "reaper", "text": "yeah well I’ve been yelling at you for the past couple minutes"}, 
 	{"speaker": "reaper", "text": "and there were probably the reason why you got hit"},
+	{"speaker": "townsoul2", "text": "(looks down in shame)"},
 	{"speaker": "reaper", "text": "well, you seem fine now come on let’s get you out of here"}
 	]
 
