@@ -48,12 +48,17 @@ scale = Vector2(1.13176, 1.1328671)
 texture = ExtResource("1_nm7lk")
 
 [node name="Label" type="Label" parent="." unique_id=1255153089]
-offset_left = -92.0
-offset_top = -287.0
-offset_right = -32.0
-offset_bottom = -264.0
+offset_left = -151.0
+offset_top = -314.0
+offset_right = 192.0
+offset_bottom = -187.0
 text = "Credits: 
-"
+Vfx artist: Sam Yates
+Sound design: Sam Yates
+Artist: Madison Hoak
+Programming: Madison Hoak and Sam Yates
+Level design: Madison Hoak and Sam Yates
+Narrative design: Madison Hoak and Sam Yates"
 
 [node name="Blowing_leaves" type="GPUParticles2D" parent="." unique_id=848005024]
 position = Vector2(-67, -4)
@@ -89,5 +94,29 @@ process_material = SubResource("ParticleProcessMaterial_pjc1l")
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2135238763]
 stream = SubResource("AudioStreamMP3_g4wvt")
 autoplay = true
+
+[node name="Label2" type="Label" parent="." unique_id=911978956]
+offset_left = -372.0
+offset_top = -58.0
+offset_right = 170.0
+offset_bottom = 243.0
+theme_override_font_sizes/font_size = 11
+text = "Song Credits:
+‘“A cold december night”, Matthew c. wright, source (Free Music Archive) and license type (CC BY) 
+
+“Stillness of spring”, Matthew c. wright, source (Free Music Archive) and license type (CC BY) 
+
+“Beckoned by the breeze”, Matthew c. Wright, source (Free Music Archive) and license type (CC BY) 
+
+“Day for night”, Matthew c. Wright, source (Free Music Archive) and license type (CC BY) 
+
+“Where nothing is measured”, Matthew c. Wright, source (Free Music Archive) and license type (CC BY) 
+
+“Petal lake”, Matthew c. Wright, source (Free Music Archive) and license type (CC BY) 
+
+“Spring simplicities”, Matthew c. Wright, source (Free Music Archive) and license type (CC BY) 
+
+“Covered Tracks”, Matthew c. Wright, source (Free Music Archive) and license type (CC BY) 
+"
 
 [connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]
