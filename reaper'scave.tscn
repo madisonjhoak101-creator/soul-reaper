@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://bns3takgm05kb"]
+
+[ext_resource type="Script" uid="uid://cdg2dikiedadx" path="res://reaper'scave.gd" id="1_qip72"]
+[ext_resource type="Texture2D" uid="uid://dguad73asckep" path="res://reapercave.jpg" id="2_qip72"]
+[ext_resource type="Script" uid="uid://c0stibbpdqw5d" path="res://reapercave.gd" id="3_j6joh"]
+[ext_resource type="PackedScene" uid="uid://chmm0wxh2qmlw" path="res://reaper.tscn" id="4_j6joh"]
+[ext_resource type="PackedScene" uid="uid://b1k1fq52gxk2y" path="res://reaperdialogue.tscn" id="5_d7k2g"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7v7y3"]
+size = Vector2(41.25, 240)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+size = Vector2(1409, 64)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(21.5, 381)
+
+[node name="Node2D" type="Node2D" unique_id=1040631192]
+script = ExtResource("1_qip72")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=129303586]
+position = Vector2(-0.5000801, 1.0000186)
+scale = Vector2(1.0399113, 1.0407358)
+texture = ExtResource("2_qip72")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=443041211]
+zoom = Vector2(0.82, 0.82)
+
+[node name="Area2D4" type="Area2D" parent="." unique_id=729027291]
+position = Vector2(695, 237)
+script = ExtResource("3_j6joh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D4" unique_id=797838362]
+position = Vector2(-13, -26)
+shape = SubResource("RectangleShape2D_7v7y3")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=503262275]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=207896528]
+position = Vector2(-0.5, 365)
+shape = SubResource("RectangleShape2D_yf5fn")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1156190668]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D2" unique_id=309115075]
+position = Vector2(-692.75, 140.5)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="Node2D3" parent="." unique_id=248704956 instance=ExtResource("4_j6joh")]
+position = Vector2(-595, 233.00002)
+scale = Vector2(0.15, 0.15)
+
+[node name="PanelContainer" parent="Node2D3" unique_id=1097206939 instance=ExtResource("5_d7k2g")]
+offset_left = -346.66663
+offset_top = -973.33325
+offset_right = 306.66638
+offset_bottom = -710.1256
+
+[connection signal="body_entered" from="Area2D4" to="Area2D4" method="_on_body_entered"]
+[connection signal="body_exited" from="Area2D4" to="Area2D4" method="_on_body_exited"]
