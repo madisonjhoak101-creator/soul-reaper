@@ -29,6 +29,7 @@
 [ext_resource type="Texture2D" uid="uid://5jt06qv5y882" path="res://1193.png" id="25_mbmuj"]
 [ext_resource type="PackedScene" uid="uid://cj3p6610nxkcq" path="res://ruinsoul2.tscn" id="26_dxc45"]
 [ext_resource type="PackedScene" uid="uid://bpq2js7sqpe8r" path="res://swampsoul2dialogue.tscn" id="29_h418m"]
+[ext_resource type="Texture2D" uid="uid://beb0onnx5w3o7" path="res://arrow.png" id="30_qp684"]
 
 [sub_resource type="Gradient" id="Gradient_e0h62"]
 offsets = PackedFloat32Array(0.018779343, 1)
@@ -263,6 +264,11 @@ offset_left = -49.0
 offset_top = -125.0
 offset_right = 59.5
 offset_bottom = -79.5
+
+[node name="Sprite2D7" type="Sprite2D" parent="." unique_id=1197783234]
+position = Vector2(-141.00006, 214)
+scale = Vector2(0.8188052, 0.5669726)
+texture = ExtResource("30_qp684")
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]

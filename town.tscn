@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://qtr4512ej2uj" path="res://townsoul2dialogue.tscn" id="7_mqebe"]
 [ext_resource type="PackedScene" uid="uid://cliyqdssq0r12" path="res://townsoul2.tscn" id="8_xtgmq"]
 [ext_resource type="PackedScene" uid="uid://c215jhwdr41ca" path="res://speechbubble.tscn" id="10_oghek"]
+[ext_resource type="Texture2D" uid="uid://beb0onnx5w3o7" path="res://arrow.png" id="13_gttat"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
 size = Vector2(41.25, 240)
@@ -141,6 +142,11 @@ script = ExtResource("4_gwqsq")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D4" unique_id=626429710]
 position = Vector2(-13, -33)
 shape = SubResource("RectangleShape2D_yf5fn")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1461351017]
+position = Vector2(393, 206.99998)
+scale = Vector2(0.8188052, 0.5669726)
+texture = ExtResource("13_gttat")
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]

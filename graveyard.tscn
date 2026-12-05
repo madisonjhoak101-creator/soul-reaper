@@ -15,6 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://5bcg1e8vs155" path="res://1187.png" id="11_5vn3g"]
 [ext_resource type="PackedScene" uid="uid://d0x6i4sqhav62" path="res://graveyardsoul2.tscn" id="12_n5y2n"]
 [ext_resource type="PackedScene" uid="uid://oekfglw0tdur" path="res://gravesoul2.tscn" id="15_2772b"]
+[ext_resource type="Texture2D" uid="uid://beb0onnx5w3o7" path="res://arrow.png" id="16_4fke8"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6ok5c"]
 size = Vector2(1395, 64.875)
@@ -244,6 +245,12 @@ offset_left = -54.0
 offset_top = -120.0
 offset_right = 62.5
 offset_bottom = -70.5
+
+[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=1955871078]
+position = Vector2(-215.00006, 245)
+rotation = -0.26339477
+scale = Vector2(0.8188052, 0.5669726)
+texture = ExtResource("16_4fke8")
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]

@@ -13,6 +13,7 @@
 [ext_resource type="PackedScene" uid="uid://dcqg7ytqy36pr" path="res://lostsoulforest.tscn" id="8_m3mdi"]
 [ext_resource type="Texture2D" uid="uid://yri70qitbsle" path="res://1161.png" id="10_bw3fi"]
 [ext_resource type="PackedScene" uid="uid://coowcecm5llwl" path="res://forestsoul2dialogue.tscn" id="10_ok2jr"]
+[ext_resource type="Texture2D" uid="uid://beb0onnx5w3o7" path="res://arrow.png" id="14_et5ox"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_stcry"]
 size = Vector2(1405, 55)
@@ -138,6 +139,11 @@ texture = ExtResource("10_bw3fi")
 position = Vector2(-10.649513, 8.729439)
 scale = Vector2(1.0000011, 1)
 shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1863103797]
+position = Vector2(47.99994, 204)
+scale = Vector2(0.8188052, 0.5669726)
+texture = ExtResource("14_et5ox")
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]
