@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c36ct33j7p7im"
+path="res://.godot/imported/Matthew C. Wright - Slow Royalty Free Piano - _Spring Simplicities_.mp3-8f849ee2d781f96b8a9682063724a521.mp3str"
+
+[deps]
+
+source_file="res://Matthew C. Wright - Slow Royalty Free Piano - _Spring Simplicities_.mp3"
+dest_files=["res://.godot/imported/Matthew C. Wright - Slow Royalty Free Piano - _Spring Simplicities_.mp3-8f849ee2d781f96b8a9682063724a521.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

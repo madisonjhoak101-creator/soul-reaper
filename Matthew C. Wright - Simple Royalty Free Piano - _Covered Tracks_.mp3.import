@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ljyl6kcigbry"
+path="res://.godot/imported/Matthew C. Wright - Simple Royalty Free Piano - _Covered Tracks_.mp3-ff03047d2546f665d3a908c746650c22.mp3str"
+
+[deps]
+
+source_file="res://Matthew C. Wright - Simple Royalty Free Piano - _Covered Tracks_.mp3"
+dest_files=["res://.godot/imported/Matthew C. Wright - Simple Royalty Free Piano - _Covered Tracks_.mp3-ff03047d2546f665d3a908c746650c22.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

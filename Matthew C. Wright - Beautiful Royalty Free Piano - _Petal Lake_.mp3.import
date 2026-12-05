@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://brf42kr2qsb0g"
+path="res://.godot/imported/Matthew C. Wright - Beautiful Royalty Free Piano - _Petal Lake_.mp3-7408ae68bcd02bb61858d9bd886e45b6.mp3str"
+
+[deps]
+
+source_file="res://Matthew C. Wright - Beautiful Royalty Free Piano - _Petal Lake_.mp3"
+dest_files=["res://.godot/imported/Matthew C. Wright - Beautiful Royalty Free Piano - _Petal Lake_.mp3-7408ae68bcd02bb61858d9bd886e45b6.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

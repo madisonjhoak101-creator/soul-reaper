@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ctwc142nnqh7m"
+path="res://.godot/imported/Matthew C. Wright - Soft Royalty Free Piano - _Beckoned by the Breeze_.mp3-85376354eef603c58a3ad81674bac639.mp3str"
+
+[deps]
+
+source_file="res://Matthew C. Wright - Soft Royalty Free Piano - _Beckoned by the Breeze_.mp3"
+dest_files=["res://.godot/imported/Matthew C. Wright - Soft Royalty Free Piano - _Beckoned by the Breeze_.mp3-85376354eef603c58a3ad81674bac639.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
