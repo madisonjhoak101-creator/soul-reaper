@@ -3,8 +3,8 @@
 [ext_resource type="Script" uid="uid://cdg2dikiedadx" path="res://reaper'scave.gd" id="1_qip72"]
 [ext_resource type="Texture2D" uid="uid://dguad73asckep" path="res://reapercave.jpg" id="2_qip72"]
 [ext_resource type="Script" uid="uid://c0stibbpdqw5d" path="res://reapercave.gd" id="3_j6joh"]
+[ext_resource type="Texture2D" uid="uid://bio265i72ji5r" path="res://1214.png" id="4_d7k2g"]
 [ext_resource type="PackedScene" uid="uid://chmm0wxh2qmlw" path="res://reaper.tscn" id="4_j6joh"]
-[ext_resource type="Texture2D" uid="uid://beb0onnx5w3o7" path="res://arrow.png" id="6_d7k2g"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7v7y3"]
 size = Vector2(41.25, 240)
@@ -47,9 +47,9 @@ position = Vector2(-692.75, 140.5)
 shape = SubResource("RectangleShape2D_g4v7s")
 
 [node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1247399167]
-position = Vector2(137.00002, 254)
-scale = Vector2(1.0353378, 0.7652817)
-texture = ExtResource("6_d7k2g")
+position = Vector2(9.0000305, 249)
+scale = Vector2(0.1233875, 0.12131938)
+texture = ExtResource("4_d7k2g")
 
 [node name="Node2D3" parent="." unique_id=248704956 instance=ExtResource("4_j6joh")]
 position = Vector2(-245, 236)

@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://bslpv4i8c1q0s" path="res://level.gd" id="1_hopn7"]
 [ext_resource type="Texture2D" uid="uid://6dpp3n6aarkm" path="res://793.png" id="1_q7rth"]
 [ext_resource type="PackedScene" uid="uid://chmm0wxh2qmlw" path="res://reaper.tscn" id="3_fews0"]
-[ext_resource type="Texture2D" uid="uid://beb0onnx5w3o7" path="res://arrow.png" id="3_qp684"]
+[ext_resource type="Texture2D" uid="uid://bio265i72ji5r" path="res://1214.png" id="3_qp684"]
 [ext_resource type="Texture2D" uid="uid://cm0qtkcg4n8i2" path="res://fog.png" id="4_hhy7r"]
 [ext_resource type="PackedScene" uid="uid://cwhdjpd8f36pq" path="res://reaperswamp.tscn" id="4_ko7ev"]
 [ext_resource type="Texture2D" uid="uid://batnut0kutwhl" path="res://841.png" id="5_n40g6"]
@@ -132,8 +132,8 @@ scale = Vector2(0.90697664, 0.9048165)
 texture = ExtResource("1_q7rth")
 
 [node name="Sprite2D7" type="Sprite2D" parent="." unique_id=1268115396]
-position = Vector2(-129, 204)
-scale = Vector2(0.71022725, 0.6751152)
+position = Vector2(-147, 212.99998)
+scale = Vector2(0.09554027, 0.09639573)
 texture = ExtResource("3_qp684")
 
 [node name="Node2D3" parent="." unique_id=1538676072 instance=ExtResource("3_fews0")]

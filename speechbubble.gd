@@ -60,3 +60,11 @@ func show_dialogue(line_data: Dictionary) -> void:
 func hide_dialogue() -> void:
 	visible = false
 	current_line_index = -1
+	if owner_name == "townsoul2":
+		var ghost = get_tree().current_scene.find_child("townsoul2")
+		if ghost != null:
+			ghost.start_following()
+
+func end_dialogue() -> void: # (or whatever your closing function/if-statement is)
+	hide() # hides the dialogue box
+	$"../Townsoul2".start_following() # adjust path to match your Scene tree!

@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://c7pkwyfm2gy2h" path="res://town.jpg" id="1_e8yg3"]
 [ext_resource type="Script" uid="uid://bslpv4i8c1q0s" path="res://level.gd" id="1_nki3b"]
 [ext_resource type="PackedScene" uid="uid://chmm0wxh2qmlw" path="res://reaper.tscn" id="2_gwqsq"]
+[ext_resource type="Texture2D" uid="uid://bio265i72ji5r" path="res://1214.png" id="3_gttat"]
 [ext_resource type="PackedScene" uid="uid://b1k1fq52gxk2y" path="res://reaperdialogue.tscn" id="4_fi1dd"]
 [ext_resource type="Script" uid="uid://ywtn7mey2v1b" path="res://area_2d.gd" id="4_gwqsq"]
 [ext_resource type="Script" uid="uid://bpk46vs4aj4x5" path="res://telloporttotown.gd" id="5_kjw1v"]
@@ -12,7 +13,6 @@
 [ext_resource type="PackedScene" uid="uid://qtr4512ej2uj" path="res://townsoul2dialogue.tscn" id="7_mqebe"]
 [ext_resource type="PackedScene" uid="uid://cliyqdssq0r12" path="res://townsoul2.tscn" id="8_xtgmq"]
 [ext_resource type="PackedScene" uid="uid://c215jhwdr41ca" path="res://speechbubble.tscn" id="10_oghek"]
-[ext_resource type="Texture2D" uid="uid://beb0onnx5w3o7" path="res://arrow.png" id="13_gttat"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
 size = Vector2(41.25, 240)
@@ -51,9 +51,9 @@ scale = Vector2(1.0985916, 1.0987483)
 texture = ExtResource("1_e8yg3")
 
 [node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1461351017]
-position = Vector2(393, 206.99998)
-scale = Vector2(0.8188052, 0.5669726)
-texture = ExtResource("13_gttat")
+position = Vector2(-338, 214)
+scale = Vector2(0.07230701, 0.08229847)
+texture = ExtResource("3_gttat")
 
 [node name="Node2D3" parent="." unique_id=1538676072 instance=ExtResource("2_gwqsq")]
 position = Vector2(-604, 204)
@@ -108,7 +108,7 @@ texture = ExtResource("6_tkreh")
 shape = SubResource("CapsuleShape2D_g4v7s")
 
 [node name="Area2D3" type="Area2D" parent="." unique_id=1196403000]
-position = Vector2(-91.99994, -133)
+position = Vector2(-204, 243)
 scale = Vector2(0.05850541, 0.07968128)
 
 [node name="Sprite2D3" type="Sprite2D" parent="Area2D3" unique_id=475740679]

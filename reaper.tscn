@@ -8,7 +8,7 @@
 radius = 161.32062
 height = 851.32117
 
-[node name="reaper" type="CharacterBody2D" unique_id=248704956]
+[node name="reaper" type="CharacterBody2D" unique_id=248704956 groups=["player"]]
 scale = Vector2(1.0600009, 1.0599996)
 script = ExtResource("1_bpyeu")
 

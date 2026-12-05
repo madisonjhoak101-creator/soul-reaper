@@ -1,10 +1,20 @@
 [gd_scene format=3 uid="uid://cliyqdssq0r12"]
 
+[ext_resource type="Script" uid="uid://dtfursbum2k8d" path="res://townsoul_2.gd" id="1_fgfia"]
 [ext_resource type="Texture2D" uid="uid://dli0diyh0fq6x" path="res://1151.png" id="1_tyugr"]
 
-[node name="Node2D" type="CharacterBody2D" unique_id=923795893]
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_fgfia"]
+radius = 25.0
+height = 116.0
+
+[node name="Node2D" type="CharacterBody2D" unique_id=923795893 groups=["player"]]
+script = ExtResource("1_fgfia")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=708100951]
 position = Vector2(-1.1920929e-06, -1.4999967)
 scale = Vector2(0.08596713, 0.09583953)
 texture = ExtResource("1_tyugr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=395826453]
+position = Vector2(-1, 1)
+shape = SubResource("CapsuleShape2D_fgfia")
