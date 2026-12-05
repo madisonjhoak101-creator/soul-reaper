@@ -4,8 +4,10 @@
 [ext_resource type="Texture2D" uid="uid://ue0lx30uc1q0" path="res://670.png" id="2_5iwgs"]
 [ext_resource type="Script" uid="uid://bim0s58su4a6f" path="res://boat.gd" id="2_fuygp"]
 [ext_resource type="PackedScene" uid="uid://chmm0wxh2qmlw" path="res://reaper.tscn" id="3_5iwgs"]
+[ext_resource type="PackedScene" uid="uid://776fgcxxhus8" path="res://reaperriver.tscn" id="5_kfypt"]
 [ext_resource type="PackedScene" uid="uid://c351otrqp4lhy" path="res://riverlostsoul.tscn" id="5_v534t"]
 [ext_resource type="Script" uid="uid://d1igypgr0gu0l" path="res://river.gd" id="6_a75lk"]
+[ext_resource type="PackedScene" uid="uid://cnsw1p2lp5pdl" path="res://riversoul.tscn" id="6_ylf0x"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
 size = Vector2(656, 91)
@@ -87,6 +89,12 @@ texture = ExtResource("2_5iwgs")
 position = Vector2(-508, 177)
 scale = Vector2(0.15, 0.15)
 
+[node name="Control" parent="Node2D2" unique_id=2004595999 instance=ExtResource("5_kfypt")]
+offset_left = -313.33322
+offset_top = -960.0
+offset_right = 320.50027
+offset_bottom = -658.0
+
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1772533004]
 position = Vector2(80, -13.000015)
 scale = Vector2(0.15, 0.15)
@@ -96,6 +104,12 @@ zoom = Vector2(0.827, 0.82)
 position = Vector2(-365, 212)
 target_position = Vector2(-62, 212)
 reaper = NodePath("../Node2D2")
+
+[node name="Control" parent="Node2D3" unique_id=1048404881 instance=ExtResource("6_ylf0x")]
+offset_left = -550.00006
+offset_top = -1380.0
+offset_right = 520.4997
+offset_bottom = -828.5
 
 [node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=1070620898]
 editor_description = "fireflys 

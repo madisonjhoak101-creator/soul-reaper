@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bslpv4i8c1q0s" path="res://level.gd" id="1_8im6m"]
 [ext_resource type="Texture2D" uid="uid://bjrvoxi8n8rnx" path="res://new forest.png" id="1_uq144"]
 [ext_resource type="PackedScene" uid="uid://chmm0wxh2qmlw" path="res://reaper.tscn" id="2_stcry"]
+[ext_resource type="Texture2D" uid="uid://beb0onnx5w3o7" path="res://arrow.png" id="3_et5ox"]
 [ext_resource type="Script" uid="uid://di1ayptqw3jas" path="res://ruin2.gd" id="4_mvm06"]
 [ext_resource type="PackedScene" uid="uid://cf851b1qe60t6" path="res://reaperforest.tscn" id="4_s4ejc"]
 [ext_resource type="Script" uid="uid://bfd7of5ymjro5" path="res://tranisition_forest.gd" id="4_vmuxp"]
@@ -53,6 +54,11 @@ spawn_positions = [NodePath("spawner/right")]
 position = Vector2(0, -2.9802322e-08)
 scale = Vector2(1.3707317, 1.3628473)
 texture = ExtResource("1_uq144")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=844373064]
+position = Vector2(23, 222)
+scale = Vector2(0.64204544, 0.5322581)
+texture = ExtResource("3_et5ox")
 
 [node name="Node2D2" parent="." unique_id=1538676072 instance=ExtResource("2_stcry")]
 position = Vector2(-591, 221.00002)

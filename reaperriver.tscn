@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://776fgcxxhus8"]
+
+[ext_resource type="Script" uid="uid://dx1baasrqn1ks" path="res://reaperriver.gd" id="1_fhu6q"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kfypt"]
+
+[node name="Control" type="PanelContainer" unique_id=2004595999]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_kfypt")
+script = ExtResource("1_fhu6q")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=383062615]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer" unique_id=2025126135]
+layout_mode = 2
+theme_override_font_sizes/font_size = 90

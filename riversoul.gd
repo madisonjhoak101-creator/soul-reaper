@@ -2,10 +2,11 @@ extends PanelContainer
 
 @onready var label: Label = $MarginContainer/Label
 # Set this to "reaper" on Reaper's bubble, and "lostsoul" on Lost Soul's bubble in the Inspector
-@export var owner_name: String = "reaper" 
+@export var owner_name: String = "riversoul" 
 
 var dialogue_lines: Array[Dictionary] = [
-{"speaker": "reaper", "text": ""}
+{"speaker": "reaper", "text": "you are free now"},
+{"speaker": "riversoul", "text": "thanks for your help"}
 	]
 
 var current_line_index: int = -1 # Start at -1 so the first press goes to 0

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bslpv4i8c1q0s" path="res://level.gd" id="1_gsvtp"]
 [ext_resource type="Texture2D" uid="uid://2ejjucv7efh3" path="res://graveyard.png" id="1_skvyd"]
 [ext_resource type="PackedScene" uid="uid://chmm0wxh2qmlw" path="res://reaper.tscn" id="2_skvyd"]
+[ext_resource type="Texture2D" uid="uid://beb0onnx5w3o7" path="res://arrow.png" id="3_4fke8"]
 [ext_resource type="PackedScene" uid="uid://deoolw2fuiqba" path="res://reapergrave.tscn" id="4_fg0kj"]
 [ext_resource type="Script" uid="uid://b55jo2j8wfiie" path="res://bar2.gd" id="4_rxxet"]
 [ext_resource type="Script" uid="uid://bvr4b1qpqnbp8" path="res://graveyard.gd" id="4_uujvg"]
@@ -116,6 +117,12 @@ spawn_positions = [NodePath("spawner/right")]
 position = Vector2(0, 3.0517578e-05)
 scale = Vector2(1.2321271, 1.2382445)
 texture = ExtResource("1_skvyd")
+
+[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=1535028639]
+position = Vector2(-216, 257.99997)
+rotation = -0.29434368
+scale = Vector2(0.6988636, 0.6705069)
+texture = ExtResource("3_4fke8")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=432142012]
 position = Vector2(-1, 361.5625)

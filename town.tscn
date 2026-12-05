@@ -50,6 +50,11 @@ position = Vector2(3.2126904e-05, -6.1690807e-06)
 scale = Vector2(1.0985916, 1.0987483)
 texture = ExtResource("1_e8yg3")
 
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1461351017]
+position = Vector2(393, 206.99998)
+scale = Vector2(0.8188052, 0.5669726)
+texture = ExtResource("13_gttat")
+
 [node name="Node2D3" parent="." unique_id=1538676072 instance=ExtResource("2_gwqsq")]
 position = Vector2(-604, 204)
 scale = Vector2(0.15, 0.15)
@@ -142,11 +147,6 @@ script = ExtResource("4_gwqsq")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D4" unique_id=626429710]
 position = Vector2(-13, -33)
 shape = SubResource("RectangleShape2D_yf5fn")
-
-[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1461351017]
-position = Vector2(393, 206.99998)
-scale = Vector2(0.8188052, 0.5669726)
-texture = ExtResource("13_gttat")
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]
