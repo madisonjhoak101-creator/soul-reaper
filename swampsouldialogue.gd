@@ -16,8 +16,9 @@ var dialogue_lines: Array[Dictionary] = [
 	{"speaker": "swampsoul2", "text": "That bastard I fell in the water and he knew I couldn’t swim"},
 	{"speaker": "reaper", "text": "woah now calm down there"},
 	{"speaker": "swampsoul2", "text": "HE WAS SO FOCUSED ON THAT STUPID MONSTER HE DIDNT CARE"},
-	{"speaker": "swapsoul2", "text": "now I’m stuck here because of his stupid hook on my hat that I can’t get off"},
-	{"speaker": "swampsoul2", "text": "(get's burned) OW!!!"},
+	{"speaker": "swampsoul2", "text": "now I’m stuck here because of his stupid hook on my hat that I can’t get off"},
+	{"speaker": "swampsoul2", "text": "(tries to touch it and gets burned)"},
+	{"speaker": "swampsoul2", "text": "OW!!!"},
 	{"speaker": "reaper", "text": "here let me help you with that and I’ll get you out of this watery abyss"}
 	]
 
