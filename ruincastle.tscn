@@ -97,7 +97,7 @@ position = Vector2(21, 239.00002)
 scale = Vector2(0.08199093, 0.08106591)
 texture = ExtResource("3_tx2as")
 
-[node name="Node2D2" parent="." unique_id=1538676072 groups=["player"] instance=ExtResource("2_klipk")]
+[node name="Node2D2" parent="." unique_id=1538676072 instance=ExtResource("2_klipk")]
 position = Vector2(-581, 214.00002)
 scale = Vector2(0.15, 0.15)
 

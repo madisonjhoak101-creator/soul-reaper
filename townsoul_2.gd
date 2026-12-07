@@ -23,3 +23,11 @@ func _physics_process(_delta: float) -> void:
 # Connect your dialogue's finished signal to this function:
 func _on_dialogue_finished() -> void:
 	start_following()
+
+func vanish() -> void:
+	var tween = create_tween()
+	tween.tween_property(self, "modulate:a", 0.0, 1.0)
+	await tween.finished
+	hide()
+	$CollisionShape2D.set_deferred("disabled", true)
+	#queue_free()

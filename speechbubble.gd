@@ -3,6 +3,7 @@ extends PanelContainer
 @onready var label: Label = $MarginContainer/Label
 # Set this to "reaper" on Reaper's bubble, and "lostsoul" on Lost Soul's bubble in the Inspector
 @export var owner_name: String = "townsoul" 
+signal dialogue_finished
 
 var dialogue_lines: Array[Dictionary] = [
 	{"speaker": "townsoul", "text": "what happened my head hurts so much."},
@@ -60,11 +61,8 @@ func show_dialogue(line_data: Dictionary) -> void:
 func hide_dialogue() -> void:
 	visible = false
 	current_line_index = -1
-	if owner_name == "townsoul2":
-		var ghost = get_tree().current_scene.find_child("townsoul2")
-		if ghost != null:
-			ghost.start_following()
-
-func end_dialogue() -> void: # (or whatever your closing function/if-statement is)
-	hide() # hides the dialogue box
-	$"../Townsoul2".start_following() # adjust path to match your Scene tree!
+	if owner_name == "reaper":
+		dialogue_finished.emit()
+		var lost_soul = get_tree().current_scene.find_child("townsoul")
+		if lost_soul != null:
+			lost_soul.hide()
