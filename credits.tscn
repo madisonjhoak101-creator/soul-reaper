@@ -104,20 +104,14 @@ theme_override_colors/font_color = Color(1, 1, 0, 1)
 theme_override_font_sizes/font_size = 13
 text = "Song Credits:
 ‘“A cold december night”, Matthew c. wright, source (Free Music Archive) and license type (CC BY) 
-
 “Stillness of spring”, Matthew c. wright, source (Free Music Archive) and license type (CC BY) 
-
 “Beckoned by the breeze”, Matthew c. Wright, source (Free Music Archive) and license type (CC BY) 
-
 “Day for night”, Matthew c. Wright, source (Free Music Archive) and license type (CC BY) 
-
 “Where nothing is measured”, Matthew c. Wright, source (Free Music Archive) and license type (CC BY) 
-
 “Petal lake”, Matthew c. Wright, source (Free Music Archive) and license type (CC BY) 
-
 “Spring simplicities”, Matthew c. Wright, source (Free Music Archive) and license type (CC BY) 
-
 “Covered Tracks”, Matthew c. Wright, source (Free Music Archive) and license type (CC BY) 
+“perennial”, Matthew c. Wright, source (Free Music Archive) and license type (CC BY) 
 "
 
 [connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]
