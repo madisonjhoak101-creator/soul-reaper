@@ -15,7 +15,7 @@ var dialogue_lines: Array[Dictionary] = [
 	{"speaker": "reaper", "text": "I promise the pain that dwells now cannot compare to the joy that’s coming"},
 	{"speaker": "forestsoul", "text": "fine but I can’t seem to get it off can you help me?"},
 	{"speaker": "forestsoul", "text": "I I feel free now....thank you"},
-	{"speaker": "forestsoul2", "text": ": They woke up to find that they can see their body laying down"},
+	{"speaker": "forestsoul2", "text": "They woke up to find that they can see their body laying down"},
 	{"speaker": "forestsoul2", "text": "why can I see myself sleeping, what happened to me"},
 	{"speaker": "repaer", "text": "you died last night when a branch hit you"},
 	{"speaker": "forestsoul2", "text": "who are you and how do you know how I died"},

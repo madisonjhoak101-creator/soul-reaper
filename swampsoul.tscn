@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://mqmaywk7bsln"]
 
 [ext_resource type="Texture2D" uid="uid://cnn6put4yrygf" path="res://944.png" id="1_lgwab"]
+[ext_resource type="Texture2D" uid="uid://du4dewlx621n7" path="res://2822.png" id="2_4l371"]
 
 [node name="Node2D" type="CharacterBody2D" unique_id=480061812]
 
@@ -8,3 +9,8 @@
 position = Vector2(0.5, -5.499999)
 scale = Vector2(0.08541392, 0.09725316)
 texture = ExtResource("1_lgwab")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1051752834]
+position = Vector2(-3, -95.00001)
+scale = Vector2(0.038725518, 0.04509798)
+texture = ExtResource("2_4l371")

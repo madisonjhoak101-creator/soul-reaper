@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://d0cwfoiilawgw"]
 
 [ext_resource type="Texture2D" uid="uid://6wksi6bs8tqx" path="res://lost souls_20261124232725.png" id="1_7v10a"]
+[ext_resource type="Texture2D" uid="uid://du4dewlx621n7" path="res://2822.png" id="2_7v10a"]
 
 [node name="Node2D" type="CharacterBody2D" unique_id=1641699941]
 
@@ -8,3 +9,8 @@
 position = Vector2(0.49999905, -6.500005)
 scale = Vector2(0.5630252, 0.63181823)
 texture = ExtResource("1_7v10a")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=94875330]
+position = Vector2(0, -103)
+scale = Vector2(0.049019605, 0.05245098)
+texture = ExtResource("2_7v10a")

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bhbp578ks7ern" path="res://barsoul.gd" id="1_0b7dj"]
 [ext_resource type="Texture2D" uid="uid://b8mle886vhlos" path="res://913.png" id="1_amva6"]
+[ext_resource type="Texture2D" uid="uid://du4dewlx621n7" path="res://2822.png" id="3_y50ot"]
 
 [node name="Node2D" type="CharacterBody2D" unique_id=130962387]
 script = ExtResource("1_0b7dj")
@@ -12,3 +13,8 @@ stop_distance = null
 position = Vector2(-4.000061, 0.9999981)
 scale = Vector2(0.09610112, 0.1018931)
 texture = ExtResource("1_amva6")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=268402460]
+position = Vector2(-4.7683716e-07, -97)
+scale = Vector2(0.04950981, 0.055392157)
+texture = ExtResource("3_y50ot")

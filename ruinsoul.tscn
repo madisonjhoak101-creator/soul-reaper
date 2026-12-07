@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://8t8y1begdrit" path="res://ruinsoul.gd" id="1_a2l4c"]
 [ext_resource type="Texture2D" uid="uid://cp6gdhq348msw" path="res://914.png" id="1_age7j"]
+[ext_resource type="Texture2D" uid="uid://du4dewlx621n7" path="res://2822.png" id="3_y06bt"]
 
 [node name="Node2D" type="CharacterBody2D" unique_id=466051746]
 script = ExtResource("1_a2l4c")
@@ -10,3 +11,8 @@ script = ExtResource("1_a2l4c")
 position = Vector2(0, -9.536743e-07)
 scale = Vector2(0.0950061, 0.10244988)
 texture = ExtResource("1_age7j")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1927970169]
+position = Vector2(0, -94)
+scale = Vector2(0.052941177, 0.05490196)
+texture = ExtResource("3_y06bt")

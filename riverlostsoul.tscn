@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://cxlulv1kxobsh" path="res://673.png" id="1_7hib4"]
 [ext_resource type="Script" uid="uid://bi5m4emnpbbod" path="res://soulreaper2.gd" id="1_eag3y"]
+[ext_resource type="Texture2D" uid="uid://du4dewlx621n7" path="res://2822.png" id="3_53qel"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yf5fn"]
 radius = 462.0
@@ -20,3 +21,8 @@ texture = ExtResource("1_7hib4")
 position = Vector2(0, -7.629393e-05)
 scale = Vector2(0.99999976, 0.99999976)
 shape = SubResource("CapsuleShape2D_yf5fn")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=2028864403]
+position = Vector2(9.999996, -880.00006)
+scale = Vector2(0.36764708, 0.34803915)
+texture = ExtResource("3_53qel")
