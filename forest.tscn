@@ -9,11 +9,11 @@
 [ext_resource type="Script" uid="uid://bfd7of5ymjro5" path="res://tranisition_forest.gd" id="4_vmuxp"]
 [ext_resource type="PackedScene" uid="uid://dbjjnhaj2jpr4" path="res://forestsoul.tscn" id="6_8im6m"]
 [ext_resource type="PackedScene" uid="uid://cce4grw3ksukt" path="res://forestsoul2.tscn" id="7_dvh0n"]
-[ext_resource type="Script" uid="uid://c4o8baxr8h1l5" path="res://braclet.gd" id="8_5rndp"]
 [ext_resource type="Texture2D" uid="uid://bcqn40vhf02tu" path="res://1159.png" id="8_d8dn4"]
 [ext_resource type="PackedScene" uid="uid://dcqg7ytqy36pr" path="res://lostsoulforest.tscn" id="8_m3mdi"]
 [ext_resource type="Texture2D" uid="uid://yri70qitbsle" path="res://1161.png" id="10_bw3fi"]
 [ext_resource type="PackedScene" uid="uid://coowcecm5llwl" path="res://forestsoul2dialogue.tscn" id="10_ok2jr"]
+[ext_resource type="Script" uid="uid://jaq61ydp3e82" path="res://items.gd" id="12_et5ox"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_stcry"]
 size = Vector2(1405, 55)
@@ -124,8 +124,8 @@ offset_right = 63.5
 offset_bottom = -81.5
 
 [node name="Area2D3" type="Area2D" parent="." unique_id=1179275922]
-position = Vector2(978, 487)
-script = ExtResource("8_5rndp")
+position = Vector2(899, 697)
+script = ExtResource("12_et5ox")
 
 [node name="Sprite2D" type="Sprite2D" parent="Area2D3" unique_id=10834146]
 position = Vector2(-475.25, -469.75)
@@ -137,8 +137,9 @@ position = Vector2(-478, -469)
 shape = SubResource("CircleShape2D_g4v7s")
 
 [node name="Area2D4" type="Area2D" parent="." unique_id=1413436643]
-position = Vector2(-354.99997, 92)
+position = Vector2(-328, 245)
 scale = Vector2(0.09390364, 0.114555255)
+script = ExtResource("12_et5ox")
 
 [node name="Sprite2D2" type="Sprite2D" parent="Area2D4" unique_id=1024454529]
 scale = Vector2(1.0000001, 1)
@@ -157,4 +158,5 @@ autoplay = true
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]
 [connection signal="body_entered" from="Area2D2" to="Area2D2" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D2" to="Area2D2" method="_on_body_exited"]
-[connection signal="area_entered" from="Area2D3" to="Area2D3" method="_on_area_entered"]
+[connection signal="area_entered" from="Area2D3" to="." method="_on_area_2d_3_area_entered"]
+[connection signal="area_entered" from="Area2D4" to="." method="_on_area_2d_4_area_entered"]

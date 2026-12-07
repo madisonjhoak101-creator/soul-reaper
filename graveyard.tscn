@@ -15,6 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://ctrugkeg6gl4j" path="res://1189.png" id="10_15rbh"]
 [ext_resource type="Texture2D" uid="uid://5bcg1e8vs155" path="res://1187.png" id="11_5vn3g"]
 [ext_resource type="PackedScene" uid="uid://d0x6i4sqhav62" path="res://graveyardsoul2.tscn" id="12_n5y2n"]
+[ext_resource type="Script" uid="uid://jaq61ydp3e82" path="res://items.gd" id="13_8md4d"]
 [ext_resource type="PackedScene" uid="uid://oekfglw0tdur" path="res://gravesoul2.tscn" id="15_2772b"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6ok5c"]
@@ -224,6 +225,7 @@ script = ExtResource("9_15rbh")
 autostart = true
 
 [node name="Area2D3" type="Area2D" parent="." unique_id=1460388163]
+script = ExtResource("13_8md4d")
 
 [node name="CollisionShape2D10" type="CollisionShape2D" parent="Area2D3" unique_id=478550499]
 position = Vector2(-220.25, 162.75)
@@ -237,6 +239,7 @@ texture = ExtResource("10_15rbh")
 [node name="Area2D4" type="Area2D" parent="." unique_id=1077959401]
 position = Vector2(133.125, 55.750004)
 scale = Vector2(0.08235005, 0.0828853)
+script = ExtResource("13_8md4d")
 
 [node name="Sprite2D5" type="Sprite2D" parent="Area2D4" unique_id=493467304]
 scale = Vector2(0.9999999, 0.99999994)
@@ -265,3 +268,5 @@ autoplay = true
 [connection signal="body_entered" from="Area2D2" to="Area2D2" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D2" to="Area2D2" method="_on_body_exited"]
 [connection signal="timeout" from="Sprite2D3/Timer" to="Sprite2D3" method="_on_timer_timeout"]
+[connection signal="area_entered" from="Area2D3" to="." method="_on_area_2d_3_area_entered"]
+[connection signal="area_entered" from="Area2D4" to="." method="_on_area_2d_4_area_entered"]

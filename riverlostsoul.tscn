@@ -8,6 +8,9 @@
 radius = 462.0
 height = 1574.0
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(1033.6, 1034.3665)
+
 [node name="CharacterBody2D2" type="CharacterBody2D" unique_id=58585494]
 scale = Vector2(0.1, 0.1)
 script = ExtResource("1_eag3y")
@@ -17,12 +20,17 @@ position = Vector2(1.9999999, 0)
 scale = Vector2(0.99999994, 0.99999994)
 texture = ExtResource("1_7hib4")
 
+[node name="Sprite2D2" type="Sprite2D" parent="Sprite2D" unique_id=2028864403]
+position = Vector2(7.999997, -880.0002)
+scale = Vector2(0.3676471, 0.34803918)
+texture = ExtResource("3_53qel")
+
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=379316771 groups=["soul"]]
 position = Vector2(0, -7.629393e-05)
 scale = Vector2(0.99999976, 0.99999976)
 shape = SubResource("CapsuleShape2D_yf5fn")
 
-[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=2028864403]
-position = Vector2(9.999996, -880.00006)
-scale = Vector2(0.36764708, 0.34803915)
-texture = ExtResource("3_53qel")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1912585091]
+position = Vector2(10.000003, -879.99976)
+scale = Vector2(0.36764705, 0.3480391)
+shape = SubResource("RectangleShape2D_g4v7s")

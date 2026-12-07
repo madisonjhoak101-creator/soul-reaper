@@ -53,7 +53,7 @@ animations = [{
 "speed": 10.0
 }]
 
-[node name="scythe" type="Area2D" unique_id=1797637083 node_paths=PackedStringArray("anim_player")]
+[node name="scythe" type="Area2D" unique_id=1797637083 node_paths=PackedStringArray("anim_player") groups=["player_hitbox"]]
 position = Vector2(-258, -168)
 collision_layer = 2
 script = ExtResource("1_ov54h")

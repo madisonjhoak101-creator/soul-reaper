@@ -9,8 +9,8 @@
 [ext_resource type="Script" uid="uid://eonilqr07oy5" path="res://town.gd" id="4_kjgoc"]
 [ext_resource type="Script" uid="uid://bk8pvfsb3q547" path="res://ruincastle.gd" id="4_rum34"]
 [ext_resource type="PackedScene" uid="uid://b5wjd23ojshqx" path="res://ruinsoul.tscn" id="5_kjgoc"]
-[ext_resource type="Script" uid="uid://ddbmog7m68nq" path="res://area_2d_3.gd" id="7_6ksma"]
 [ext_resource type="Texture2D" uid="uid://b63b6bvhj1gdr" path="res://1139.png" id="7_kj3il"]
+[ext_resource type="Script" uid="uid://jaq61ydp3e82" path="res://items.gd" id="14_alwwd"]
 [ext_resource type="Texture2D" uid="uid://bqokitn1y7vn5" path="res://1194.png" id="14_tx2as"]
 [ext_resource type="PackedScene" uid="uid://cj3p6610nxkcq" path="res://ruinsoul2.tscn" id="19_02qq1"]
 [ext_resource type="PackedScene" uid="uid://sg577rkvdn0p" path="res://castlesoul2.tscn" id="21_rafwa"]
@@ -146,9 +146,8 @@ position = Vector2(521, 202)
 position = Vector2(-8, -18)
 
 [node name="Area2D3" type="Area2D" parent="." unique_id=568268929]
-position = Vector2(400, 469)
-collision_mask = 2
-script = ExtResource("7_6ksma")
+position = Vector2(383, 459)
+script = ExtResource("14_alwwd")
 
 [node name="Sprite2D" type="Sprite2D" parent="Area2D3" unique_id=858985600]
 position = Vector2(-504, -204.00002)
@@ -174,6 +173,7 @@ autoplay = true
 
 [node name="Area2D4" type="Area2D" parent="." unique_id=1918360413]
 position = Vector2(245, 2)
+script = ExtResource("14_alwwd")
 
 [node name="Sprite2D3" type="Sprite2D" parent="Area2D4" unique_id=1746500824]
 position = Vector2(134, 253)
@@ -189,3 +189,4 @@ shape = SubResource("RectangleShape2D_7numd")
 [connection signal="body_entered" from="Area2D2" to="Area2D2" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D2" to="Area2D2" method="_on_body_exited"]
 [connection signal="area_entered" from="Area2D3" to="." method="_on_area_2d_3_area_entered"]
+[connection signal="area_entered" from="Area2D4" to="." method="_on_area_2d_4_area_entered"]
