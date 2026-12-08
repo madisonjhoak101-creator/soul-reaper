@@ -3,7 +3,7 @@ extends CharacterBody2D
 @onready var ghost_sprite = $Sprite2D
 @onready var sprite = $Sprite2D2
 @export var detection_range: float = 100.0
-@export var speed: float = 50.0
+@export var speed: float = 80.0
 @export var target_position: Vector2 = Vector2(500,300)
 @export var reaper: Node2D
 
