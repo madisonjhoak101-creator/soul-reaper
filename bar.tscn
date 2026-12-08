@@ -10,10 +10,10 @@
 [ext_resource type="Script" uid="uid://dcmpjd7iabqin" path="res://swamp2.gd" id="6_fhoit"]
 [ext_resource type="Script" uid="uid://blgtc8rg3fpr" path="res://bottle.gd" id="6_sm06w"]
 [ext_resource type="PackedScene" uid="uid://cqnyfyepibir7" path="res://barsoul.tscn" id="7_fhoit"]
+[ext_resource type="Texture2D" uid="uid://bkwompjhwu23m" path="res://1163.png" id="9_dxdbn"]
 [ext_resource type="PackedScene" uid="uid://0ehtg3jvbxym" path="res://barsouldialogue.tscn" id="10_5pmlc"]
 [ext_resource type="PackedScene" uid="uid://bk2g43fm6dfoe" path="res://barsoul2.tscn" id="10_d3clh"]
 [ext_resource type="PackedScene" uid="uid://d01gmqf05hj15" path="res://barsoul2dialogue.tscn" id="13_tglx6"]
-[ext_resource type="PackedScene" uid="uid://1namlmevd25v" path="res://items.tscn" id="14_jcdxj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
 size = Vector2(1404, 63)
@@ -100,6 +100,21 @@ position = Vector2(478, 103)
 scale = Vector2(0.10416665, 0.10541945)
 texture = ExtResource("4_fhoit")
 
+[node name="Area2D4" type="Area2D" parent="." unique_id=1670396868]
+position = Vector2(-753, 154)
+collision_mask = 2
+script = ExtResource("6_sm06w")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Area2D4" unique_id=1057441342]
+position = Vector2(477.99994, 103)
+scale = Vector2(0.10416665, 0.10541943)
+shape = SubResource("RectangleShape2D_yf5fn")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Area2D4" unique_id=1517207738]
+position = Vector2(478, 103)
+scale = Vector2(0.10416665, 0.10541945)
+texture = ExtResource("9_dxdbn")
+
 [node name="Area2D3" type="Area2D" parent="." unique_id=9091332]
 script = ExtResource("6_fhoit")
 
@@ -142,12 +157,9 @@ offset_bottom = -85.5
 stream = SubResource("AudioStreamMP3_tglx6")
 autoplay = true
 
-[node name="Node2D4" parent="." unique_id=2017578528 instance=ExtResource("14_jcdxj")]
-position = Vector2(-316, 253)
-
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]
 [connection signal="area_entered" from="Area2D2" to="Area2D2" method="_on_area_entered"]
+[connection signal="area_entered" from="Area2D4" to="Area2D4" method="_on_area_entered"]
 [connection signal="body_entered" from="Area2D3" to="Area2D3" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D3" to="Area2D3" method="_on_body_exited"]
-[connection signal="area_entered" from="Node2D4" to="Node2D4" method="_on_area_entered"]
