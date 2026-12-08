@@ -4,7 +4,7 @@ extends PanelContainer
 @onready var label: Label = $MarginContainer/Label
 # Set this to "reaper" on Reaper's bubble, and "lostsoul" on Lost Soul's bubble in the Inspector
 @export var owner_name: String = "forestsoul" 
-
+var dialogue_completed: bool = false
 var dialogue_lines: Array[Dictionary] = [
 	{"speaker": "reaper", "text": "woah that’s a nasty wound there what happened to you?"},
 	{"speaker": "forestsoul", "text": "shot....by a hunter"},
@@ -46,14 +46,17 @@ func advance_dialogue() -> void:
 		show_dialogue(dialogue_lines[current_line_index])
 	else:
 		hide_dialogue()
+		dialogue_completed = true
+		get_parent().queue_free()
 
 func show_dialogue(line_data: Dictionary) -> void:
+	if dialogue_completed == false: 
 	# Only show THIS bubble if this character is the current speaker
-	if line_data["speaker"] == owner_name:
-		label.text = line_data["text"]
-		visible = true
-	else:
-		visible = false
+		if line_data["speaker"] == owner_name:
+			label.text = line_data["text"]
+			visible = true
+		else:
+			visible = false
 
 func hide_dialogue() -> void:
 	visible = false
