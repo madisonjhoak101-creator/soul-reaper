@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://c351otrqp4lhy" path="res://riverlostsoul.tscn" id="5_v534t"]
 [ext_resource type="Script" uid="uid://d1igypgr0gu0l" path="res://river.gd" id="6_a75lk"]
 [ext_resource type="PackedScene" uid="uid://cnsw1p2lp5pdl" path="res://riversoul.tscn" id="6_ylf0x"]
+[ext_resource type="Texture2D" uid="uid://tsayjbw7j60k" path="res://portal.png" id="9_k2hi4"]
 [ext_resource type="Texture2D" uid="uid://dvuqj2ua7i1m4" path="res://end.png" id="9_pmd8a"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
@@ -86,16 +87,6 @@ position = Vector2(68.00001, 261.00003)
 scale = Vector2(1.1101493, 1.0472528)
 texture = ExtResource("2_5iwgs")
 
-[node name="Node2D2" parent="." unique_id=1538676072 instance=ExtResource("3_5iwgs")]
-position = Vector2(-508, 177)
-scale = Vector2(0.15, 0.15)
-
-[node name="Control" parent="Node2D2" unique_id=2004595999 instance=ExtResource("5_kfypt")]
-offset_left = -313.33322
-offset_top = -960.0
-offset_right = 320.50027
-offset_bottom = -658.0
-
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1772533004]
 position = Vector2(80, -13.000015)
 scale = Vector2(0.15, 0.15)
@@ -136,6 +127,11 @@ script = ExtResource("6_a75lk")
 position = Vector2(64, 26)
 shape = SubResource("RectangleShape2D_d0u6y")
 
+[node name="Sprite2D" type="Sprite2D" parent="Area2D2" unique_id=537925940]
+position = Vector2(49.75, 35)
+scale = Vector2(0.18999998, 0.20193021)
+texture = ExtResource("9_k2hi4")
+
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=933616261]
 stream = SubResource("AudioStreamMP3_a75lk")
 autoplay = true
@@ -144,6 +140,16 @@ autoplay = true
 position = Vector2(6, 3.499998)
 scale = Vector2(0.19813175, 0.16958043)
 texture = ExtResource("9_pmd8a")
+
+[node name="Node2D2" parent="." unique_id=1538676072 instance=ExtResource("3_5iwgs")]
+position = Vector2(-508, 177)
+scale = Vector2(0.15, 0.15)
+
+[node name="Control" parent="Node2D2" unique_id=2004595999 instance=ExtResource("5_kfypt")]
+offset_left = -313.33322
+offset_top = -960.0
+offset_right = 320.50027
+offset_bottom = -658.0
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]
