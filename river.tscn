@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://c351otrqp4lhy" path="res://riverlostsoul.tscn" id="5_v534t"]
 [ext_resource type="Script" uid="uid://d1igypgr0gu0l" path="res://river.gd" id="6_a75lk"]
 [ext_resource type="PackedScene" uid="uid://cnsw1p2lp5pdl" path="res://riversoul.tscn" id="6_ylf0x"]
+[ext_resource type="Texture2D" uid="uid://dvuqj2ua7i1m4" path="res://end.png" id="9_pmd8a"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
 size = Vector2(656, 91)
@@ -127,9 +128,24 @@ script = ExtResource("6_a75lk")
 position = Vector2(63, 34)
 shape = SubResource("RectangleShape2D_d0u6y")
 
+[node name="Area2D2" type="Area2D" parent="." unique_id=482548374]
+position = Vector2(-58, 149)
+script = ExtResource("6_a75lk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2" unique_id=112021278]
+position = Vector2(64, 26)
+shape = SubResource("RectangleShape2D_d0u6y")
+
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=933616261]
 stream = SubResource("AudioStreamMP3_a75lk")
 autoplay = true
 
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1636728680]
+position = Vector2(6, 3.499998)
+scale = Vector2(0.19813175, 0.16958043)
+texture = ExtResource("9_pmd8a")
+
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]
+[connection signal="body_entered" from="Area2D2" to="Area2D2" method="_on_body_entered"]
+[connection signal="body_exited" from="Area2D2" to="Area2D2" method="_on_body_exited"]
