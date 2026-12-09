@@ -80,4 +80,4 @@ layout_mode = 2
 
 [node name="Label" type="Label" parent="MarginContainer" unique_id=2007616573]
 layout_mode = 2
-theme_override_font_sizes/font_size = 91
+theme_override_font_sizes/font_size = 90

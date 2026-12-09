@@ -40,7 +40,7 @@ size = Vector2(633.60016, 611.84174)
 script = ExtResource("1_nki3b")
 player = NodePath("Node2D3")
 spawn_positions = [NodePath("spawnposition/rightside")]
-reaper_dialogue_box = NodePath("PanelContainer")
+reaper_dialogue_box = NodePath("Node2D3/PanelContainer")
 town_soul = NodePath("Node2D2")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=574956481]
@@ -57,14 +57,14 @@ texture = ExtResource("3_gttat")
 position = Vector2(-604, 204)
 scale = Vector2(0.15, 0.15)
 
+[node name="PanelContainer" parent="Node2D3" unique_id=1097206939 instance=ExtResource("4_fi1dd")]
+offset_left = -466.66684
+offset_top = -1053.3333
+offset_right = 526.6666
+offset_bottom = -619.9998
+
 [node name="Camera2D" type="Camera2D" parent="." unique_id=537554167]
 zoom = Vector2(0.82, 0.82)
-
-[node name="PanelContainer" parent="." unique_id=1097206939 instance=ExtResource("4_fi1dd")]
-offset_left = -671.0
-offset_top = -8.0
-offset_right = -430.0
-offset_bottom = 117.0
 
 [node name="Area2D" type="Area2D" parent="." unique_id=103403959]
 position = Vector2(694, 226)
